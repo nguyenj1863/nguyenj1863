@@ -1,6 +1,12 @@
-<p align="center">
-  <a href="https://nguyenj1863s-projects.vercel.app/"><img src="./assets/seal.svg" width="340" alt="A smiling whipped cream seal waving next to a strawberry on crème brûlée. Visit John's portfolio."></a>
-</p>
+<details align="center">
+  <summary align="center">
+    <img src="./assets/seal-ripple.svg" width="390" alt="A smiling whipped cream seal on crème brûlée, drawn with changing ASCII characters."><br>
+    <sub>Pet the seal</sub>
+  </summary>
+  <p align="center">
+    <img src="./assets/seal-hearts.svg" width="240" alt="The seal loves it! Five pulsing ASCII hearts.">
+  </p>
+</details>
 
 <h2 align="center">Hey, I'm John Nguyen :)</h2>
 
