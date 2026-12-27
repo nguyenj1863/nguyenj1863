@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="58" height="56" viewBox="0 0 29 28" shape-rendering="crispEdges" role="img">
+<title>React</title>
+<style>.shine{opacity:0}@keyframes glint{0%,90%,100%{opacity:0}95%{opacity:.64}}@media(prefers-reduced-motion:no-preference){.shine{animation:glint 10s ease-in-out infinite}}</style>
+<g transform="translate(3 2)">
+<path fill="#48d9f4" d="M6 1h3v1H6zM15 1h3v1H15zM5 2h5v1H5zM14 2h5v1H14zM5 3h6v1H5zM13 3h6v1H13zM5 4h2v1H5zM10 4h4v1H10zM17 4h2v1H17zM5 5h2v1H5zM11 5h2v1H11zM17 5h2v1H17zM5 6h2v1H5zM10 6h4v1H10zM17 6h2v1H17zM5 7h14v1H5zM3 8h8v1H3zM13 8h8v1H13zM1 9h6v1H1zM8 9h1v1H8zM15 9h1v1H15zM17 9h6v1H17zM0 10h4v1H0zM6 10h3v1H6zM15 10h3v1H15zM20 10h4v1H20zM0 11h3v1H0zM6 11h2v1H6zM16 11h2v1H16zM21 11h3v1H21zM0 12h3v1H0zM6 12h2v1H6zM16 12h2v1H16zM21 12h3v1H21zM0 13h4v1H0zM6 13h3v1H6zM15 13h3v1H15zM20 13h4v1H20zM1 14h6v1H1zM8 14h1v1H8zM15 14h1v1H15zM17 14h6v1H17zM3 15h8v1H3zM13 15h8v1H13zM5 16h14v1H5zM5 17h2v1H5zM10 17h4v1H10zM17 17h2v1H17zM5 18h2v1H5zM11 18h2v1H11zM17 18h2v1H17zM5 19h2v1H5zM10 19h4v1H10zM17 19h2v1H17zM5 20h6v1H5zM13 20h6v1H13zM5 21h5v1H5zM14 21h5v1H14zM6 22h3v1H6zM15 22h3v1H15z"/>
+<path fill="#22c7ed" d="M10 10h4v1H10zM10 11h4v1H10zM10 12h4v1H10zM10 13h4v1H10z"/>
+<path class="shine" style="animation-delay:-6.05s" fill="#fff" d="M9 3h2v1H9zM10 4h1v1H10zM6 6h1v1H6zM5 7h3v1H5zM4 8h3v1H4zM3 9h3v1H3zM2 10h2v1H2zM1 11h2v1H1zM0 12h3v1H0zM0 13h2v1H0z"/>
+</g>
+</svg>

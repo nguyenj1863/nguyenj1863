@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="58" height="56" viewBox="0 0 29 28" shape-rendering="crispEdges" role="img">
+<title>PyTorch</title>
+<style>.shine{opacity:0}@keyframes glint{0%,90%,100%{opacity:0}95%{opacity:.64}}@media(prefers-reduced-motion:no-preference){.shine{animation:glint 10s ease-in-out infinite}}</style>
+<g transform="translate(3 2)">
+<path fill="#fc5228" d="M10 1h4v1H10zM9 2h5v1H9zM8 3h6v1H8zM7 4h6v1H7zM6 5h6v1H6zM5 6h6v1H5zM4 7h6v1H4zM3 8h6v1H3zM2 9h6v1H2zM2 10h5v1H2zM2 11h4v1H2z"/>
+<path fill="#ef4826" d="M16 8h4v1H16zM16 9h4v1H16zM17 10h4v1H17zM18 11h3v1H18zM3 12h3v1H3zM18 12h3v1H18zM3 13h3v1H3zM18 13h3v1H18zM3 14h3v1H3zM18 14h3v1H18zM3 15h3v1H3zM18 15h3v1H18zM3 16h3v1H3zM18 16h3v1H18zM3 17h4v1H3zM17 17h4v1H17zM4 18h4v1H4zM16 18h4v1H16zM4 19h5v1H4zM15 19h5v1H15zM5 20h14v1H5zM6 21h12v1H6zM8 22h8v1H8z"/>
+<path fill="#ff693a" d="M16 3h3v1H16zM16 4h3v1H16zM16 5h3v1H16z"/>
+<path class="shine" style="animation-delay:-2.60s" fill="#fff" d="M11 1h3v1H11zM10 2h3v1H10zM9 3h3v1H9zM8 4h3v1H8zM7 5h3v1H7zM6 6h3v1H6zM5 7h3v1H5zM4 8h3v1H4zM3 9h3v1H3zM2 10h3v1H2zM2 11h2v1H2z"/>
+</g>
+</svg>

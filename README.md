@@ -16,7 +16,7 @@ I'm currently building a **study pet**.
 At **Karbon Digital**, I built multilingual RAG pipelines that used OCR to extract text from scanned documents, retrieved relevant passages, and generated summaries. At **Kal-Polymers**, I built dashboards that helped the finance team track market prices and production teams compare downtime across nine lines.
 
 <p align="center">
-  <img src="./assets/pixel-stack.svg" width="464" alt="Tech stack: Python, TypeScript, C++, React, Next.js, PostgreSQL, PyTorch, and Docker">
+  <img src="./assets/stack/python.svg" width="58" title="Python" alt="Python"><img src="./assets/stack/typescript.svg" width="58" title="TypeScript" alt="TypeScript"><img src="./assets/stack/cpp.svg" width="58" title="C++" alt="C++"><img src="./assets/stack/react.svg" width="58" title="React" alt="React"><img src="./assets/stack/nextjs.svg" width="58" title="Next.js" alt="Next.js"><img src="./assets/stack/postgresql.svg" width="58" title="PostgreSQL" alt="PostgreSQL"><img src="./assets/stack/pytorch.svg" width="58" title="PyTorch" alt="PyTorch"><img src="./assets/stack/docker.svg" width="58" title="Docker" alt="Docker">
 </p>
 
 ### Hackathon projects
