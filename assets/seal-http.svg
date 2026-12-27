@@ -4,44 +4,43 @@
 text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; text-anchor:middle}
 .ink{fill:#352227}.milk{fill:#836658}.soft{fill:#bda495}.light{fill:#ddcebe}.gold{fill:#e5932c}.sugar{fill:#843913}.red{fill:#b72529}.leaf{fill:#629146}.seed{fill:#ffda83}.pink{fill:#ee8377}.shine{fill:#fff1b6}
 #face .ink{font-size:16px}
-.temple,.err,.fix,.peek,.fault,.ok,.glow,.code{opacity:0}
-@keyframes loadbar{0%,10%,97%,100%{transform:scaleX(.08)}45%,90%{transform:scaleX(1)}}
-@keyframes peek{0%{opacity:0}4%{opacity:0}5%{opacity:1}6%{opacity:0}50%{opacity:0}51%{opacity:1}52%{opacity:0}78%{opacity:0}80%{opacity:1}92%{opacity:1}93%{opacity:0}100%{opacity:0}}
-@keyframes happy{0%{opacity:1}4%{opacity:1}5%{opacity:0}6%{opacity:1}50%{opacity:1}51%{opacity:0}52%{opacity:1}78%{opacity:1}80%{opacity:0}92%{opacity:0}93%{opacity:1}100%{opacity:1}}
+.err,.fix,.peek,.fault,.ok,.glow,.code{opacity:0}
+@keyframes peek{0%{opacity:0}6%{opacity:0}7%{opacity:1}9%{opacity:1}10%{opacity:0}50%{opacity:0}51%{opacity:1}52%{opacity:0}79%{opacity:0}81%{opacity:1}92%{opacity:1}93%{opacity:0}100%{opacity:0}}
+@keyframes happy{0%{opacity:1}6%{opacity:1}7%{opacity:0}9%{opacity:0}10%{opacity:1}50%{opacity:1}51%{opacity:0}52%{opacity:1}79%{opacity:1}81%{opacity:0}92%{opacity:0}93%{opacity:1}100%{opacity:1}}
 @keyframes seal{0%{transform:translate(0px,0px) rotate(0deg)}7%{transform:translate(0px,-4px) rotate(-3deg)}15%{transform:translate(0px,3px) rotate(0deg)}28%{transform:translate(0px,0px) rotate(-1deg)}41%{transform:translate(0px,4px) rotate(1deg)}46%{transform:translate(0px,3px) rotate(0deg)}49%{transform:translate(0px,-10px) rotate(-5deg)}54%{transform:translate(0px,-3px) rotate(-4deg)}61%{transform:translate(0px,0px) rotate(0deg)}75%{transform:translate(0px,3px) rotate(1deg)}80%{transform:translate(0px,-3px) rotate(0deg)}84%{transform:translate(0px,-13px) rotate(2deg)}88%{transform:translate(0px,1px) rotate(-1deg)}93%{transform:translate(0px,-4px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes specs{0%{transform:translate(0px,0px) rotate(0deg)}46%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,6px) rotate(4deg)}82%{transform:translate(0px,6px) rotate(4deg)}86%{transform:translate(0px,-3px) rotate(-2deg)}89%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes temple{0%{opacity:0}4%{opacity:0}11%{opacity:1}71%{opacity:1}78%{opacity:0}100%{opacity:0}}
-@keyframes eyes{0%{transform:translate(0px,0px) rotate(0deg)}4%{transform:translate(-5px,0px) rotate(0deg)}70%{transform:translate(-5px,0px) rotate(0deg)}78%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes yaw{0%{transform:translate(0px,0px) skewY(0deg) scaleX(1)}3%{transform:translate(0px,0px) skewY(0deg) scaleX(1)}12%{transform:translate(-37px,3px) skewY(-6deg) scaleX(0.81)}46%{transform:translate(-37px,3px) skewY(-6deg) scaleX(0.81)}50%{transform:translate(-30.709999999999997px,2.4899999999999998px) skewY(-4.9799999999999995deg) scaleX(0.8423)}57%{transform:translate(-37px,3px) skewY(-6deg) scaleX(0.81)}71%{transform:translate(-37px,3px) skewY(-6deg) scaleX(0.81)}79%{transform:translate(0px,0px) skewY(0deg) scaleX(1)}100%{transform:translate(0px,0px) skewY(0deg) scaleX(1)}}
-@keyframes run{0%{opacity:1}46%{opacity:1}47%{opacity:0}96%{opacity:0}97%{opacity:1}100%{opacity:1}}
-@keyframes err{0%{opacity:0}46%{opacity:0}47%{opacity:1}57%{opacity:1}58%{opacity:0}100%{opacity:0}}
-@keyframes fix{0%{opacity:0}57%{opacity:0}58%{opacity:1}69%{opacity:1}70%{opacity:0}100%{opacity:0}}
-@keyframes left{0%{transform:translate(0px,0px) rotate(0deg)}6%{transform:translate(0px,0px) rotate(0deg)}13%{transform:translate(0px,0px) rotate(-12deg)}15%{transform:translate(-4px,-3px) rotate(5deg)}17%{transform:translate(-4px,-3px) rotate(-12deg)}19%{transform:translate(-4px,-3px) rotate(5deg)}21%{transform:translate(-4px,-3px) rotate(-12deg)}23%{transform:translate(-4px,-3px) rotate(5deg)}25%{transform:translate(-4px,-3px) rotate(-12deg)}27%{transform:translate(-4px,-3px) rotate(5deg)}29%{transform:translate(-4px,-3px) rotate(-12deg)}31%{transform:translate(-4px,-3px) rotate(5deg)}33%{transform:translate(-4px,-3px) rotate(-12deg)}35%{transform:translate(-4px,-3px) rotate(5deg)}37%{transform:translate(-4px,-3px) rotate(-12deg)}39%{transform:translate(-4px,-3px) rotate(5deg)}41%{transform:translate(-4px,-3px) rotate(-12deg)}43%{transform:translate(-4px,-3px) rotate(5deg)}45%{transform:translate(-4px,-3px) rotate(-12deg)}47%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,0px) rotate(-21deg)}56%{transform:translate(0px,0px) rotate(-10deg)}57%{transform:translate(-4px,-3px) rotate(-12deg)}59%{transform:translate(-4px,-3px) rotate(5deg)}61%{transform:translate(-4px,-3px) rotate(-12deg)}63%{transform:translate(-4px,-3px) rotate(5deg)}64%{transform:translate(0px,0px) rotate(-4deg)}65%{transform:translate(-4px,-3px) rotate(-12deg)}67%{transform:translate(0px,0px) rotate(-4deg)}69%{transform:translate(0px,3px) rotate(-4deg)}72%{transform:translate(0px,0px) rotate(-4deg)}78%{transform:translate(0px,0px) rotate(-2deg)}82%{transform:translate(0px,0px) rotate(-3deg)}86%{transform:translate(0px,-4px) rotate(-4deg)}89%{transform:translate(0px,0px) rotate(-3deg)}94%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes right{0%{transform:translate(0px,0px) rotate(0deg)}6%{transform:translate(0px,0px) rotate(0deg)}13%{transform:translate(0px,0px) rotate(12deg)}15%{transform:translate(-4px,4px) rotate(12deg)}17%{transform:translate(-4px,4px) rotate(-5deg)}19%{transform:translate(-4px,4px) rotate(12deg)}21%{transform:translate(-4px,4px) rotate(-5deg)}23%{transform:translate(-4px,4px) rotate(12deg)}25%{transform:translate(-4px,4px) rotate(-5deg)}27%{transform:translate(-4px,4px) rotate(12deg)}29%{transform:translate(-4px,4px) rotate(-5deg)}31%{transform:translate(-4px,4px) rotate(12deg)}33%{transform:translate(-4px,4px) rotate(-5deg)}35%{transform:translate(-4px,4px) rotate(12deg)}37%{transform:translate(-4px,4px) rotate(-5deg)}39%{transform:translate(-4px,4px) rotate(12deg)}41%{transform:translate(-4px,4px) rotate(-5deg)}43%{transform:translate(-4px,4px) rotate(12deg)}45%{transform:translate(-4px,4px) rotate(-5deg)}47%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,0px) rotate(21deg)}56%{transform:translate(0px,0px) rotate(10deg)}57%{transform:translate(-4px,4px) rotate(-5deg)}59%{transform:translate(-4px,4px) rotate(12deg)}61%{transform:translate(-4px,4px) rotate(-5deg)}63%{transform:translate(-4px,4px) rotate(12deg)}64%{transform:translate(0px,0px) rotate(0deg)}65%{transform:translate(-4px,4px) rotate(-5deg)}67%{transform:translate(0px,0px) rotate(23deg)}69%{transform:translate(0px,3px) rotate(-10deg)}72%{transform:translate(0px,0px) rotate(0deg)}78%{transform:translate(0px,0px) rotate(5deg)}82%{transform:translate(0px,0px) rotate(32deg)}86%{transform:translate(0px,-4px) rotate(57deg)}89%{transform:translate(0px,0px) rotate(45deg)}94%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes code{0%{opacity:0}14%{opacity:0}17%{opacity:1}45%{opacity:1}48%{opacity:0}56%{opacity:0}59%{opacity:1}68%{opacity:1}70%{opacity:0}100%{opacity:0}}
-@keyframes glow{0%{opacity:0}22%{opacity:0}43%{opacity:1}48%{opacity:1}51%{opacity:0}54%{opacity:0.6}55%{opacity:0}69%{opacity:0}71%{opacity:1}89%{opacity:0.7}96%{opacity:0}100%{opacity:0}}
+@keyframes specs{0%{transform:translate(0px,0px) rotate(0deg)}46%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,8px) rotate(6deg)}60%{transform:translate(0px,8px) rotate(6deg)}64%{transform:translate(0px,-3px) rotate(-2deg)}68%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes err{0%{opacity:0}46%{opacity:0}47%{opacity:1}65%{opacity:1}66%{opacity:0}100%{opacity:0}}
+@keyframes left{0%{transform:translate(0px,0px) rotate(0deg)}6%{transform:translate(0px,0px) rotate(0deg)}13%{transform:translate(0px,0px) rotate(-12deg)}15%{transform:translate(0px,0px) rotate(5deg)}17%{transform:translate(0px,0px) rotate(-12deg)}19%{transform:translate(0px,0px) rotate(5deg)}21%{transform:translate(0px,0px) rotate(-12deg)}23%{transform:translate(0px,0px) rotate(5deg)}25%{transform:translate(0px,0px) rotate(-12deg)}27%{transform:translate(0px,0px) rotate(5deg)}29%{transform:translate(0px,0px) rotate(-12deg)}31%{transform:translate(0px,0px) rotate(5deg)}33%{transform:translate(0px,0px) rotate(-12deg)}35%{transform:translate(0px,0px) rotate(5deg)}37%{transform:translate(0px,0px) rotate(-12deg)}39%{transform:translate(0px,0px) rotate(5deg)}41%{transform:translate(0px,0px) rotate(-12deg)}43%{transform:translate(0px,0px) rotate(5deg)}45%{transform:translate(0px,0px) rotate(-12deg)}47%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,0px) rotate(-21deg)}56%{transform:translate(0px,0px) rotate(-10deg)}60%{transform:translate(0px,0px) rotate(-4deg)}64%{transform:translate(0px,0px) rotate(-5deg)}68%{transform:translate(0px,0px) rotate(-4deg)}70%{transform:translate(0px,0px) rotate(-11deg)}72%{transform:translate(0px,0px) rotate(5deg)}74%{transform:translate(0px,0px) rotate(-11deg)}76%{transform:translate(0px,0px) rotate(-4deg)}78%{transform:translate(0px,0px) rotate(-4deg)}81%{transform:translate(0px,0px) rotate(-4deg)}84%{transform:translate(0px,0px) rotate(-14deg)}89%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes right{0%{transform:translate(0px,0px) rotate(0deg)}6%{transform:translate(0px,0px) rotate(0deg)}13%{transform:translate(0px,0px) rotate(12deg)}15%{transform:translate(0px,0px) rotate(12deg)}17%{transform:translate(0px,0px) rotate(-5deg)}19%{transform:translate(0px,0px) rotate(12deg)}21%{transform:translate(0px,0px) rotate(-5deg)}23%{transform:translate(0px,0px) rotate(12deg)}25%{transform:translate(0px,0px) rotate(-5deg)}27%{transform:translate(0px,0px) rotate(12deg)}29%{transform:translate(0px,0px) rotate(-5deg)}31%{transform:translate(0px,0px) rotate(12deg)}33%{transform:translate(0px,0px) rotate(-5deg)}35%{transform:translate(0px,0px) rotate(12deg)}37%{transform:translate(0px,0px) rotate(-5deg)}39%{transform:translate(0px,0px) rotate(12deg)}41%{transform:translate(0px,0px) rotate(-5deg)}43%{transform:translate(0px,0px) rotate(12deg)}45%{transform:translate(0px,0px) rotate(-5deg)}47%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,0px) rotate(21deg)}56%{transform:translate(0px,0px) rotate(10deg)}60%{transform:translate(0px,0px) rotate(36deg)}64%{transform:translate(0px,0px) rotate(57deg)}68%{transform:translate(0px,0px) rotate(50deg)}70%{transform:translate(0px,0px) rotate(-5deg)}72%{transform:translate(0px,0px) rotate(11deg)}74%{transform:translate(0px,0px) rotate(-5deg)}76%{transform:translate(0px,0px) rotate(25deg)}78%{transform:translate(0px,0px) rotate(-8deg)}81%{transform:translate(0px,0px) rotate(2deg)}84%{transform:translate(0px,0px) rotate(14deg)}89%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes code{0%{opacity:0}14%{opacity:0}17%{opacity:1}45%{opacity:1}48%{opacity:0}77%{opacity:0}79%{opacity:1}84%{opacity:0}100%{opacity:0}}
+@keyframes glow{0%{opacity:0}22%{opacity:0}43%{opacity:1}48%{opacity:1}51%{opacity:0}54%{opacity:0.6}55%{opacity:0}77%{opacity:0}79%{opacity:1}89%{opacity:0.7}96%{opacity:0}100%{opacity:0}}
 @keyframes fault{0%{opacity:0}46%{opacity:0}48%{opacity:1}55%{opacity:1}58%{opacity:0}100%{opacity:0}}
-@keyframes ok{0%{opacity:0}69%{opacity:0}70%{opacity:1}96%{opacity:1}97%{opacity:0}100%{opacity:0}}
-@keyframes berry{0%{transform:translate(0px,0px) rotate(0deg)}46%{transform:translate(0px,0px) rotate(0deg)}47%{transform:translate(0px,0px) rotate(5deg)}48%{transform:translate(0px,0px) rotate(-6deg)}49%{transform:translate(0px,0px) rotate(5deg)}50%{transform:translate(0px,0px) rotate(-4deg)}52%{transform:translate(0px,0px) rotate(0deg)}69%{transform:translate(0px,0px) rotate(0deg)}72%{transform:translate(0px,-5px) rotate(-3deg)}76%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
-@keyframes enter{0%{transform:translate(0px,0px) rotate(0deg)}68%{transform:translate(0px,0px) rotate(0deg)}69%{transform:translate(0px,3px) rotate(0deg)}71%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes ok{0%{opacity:0}78%{opacity:0}79%{opacity:1}96%{opacity:1}97%{opacity:0}100%{opacity:0}}
+@keyframes berry{0%{transform:translate(0px,0px) rotate(0deg)}46%{transform:translate(0px,0px) rotate(0deg)}47%{transform:translate(0px,0px) rotate(5deg)}48%{transform:translate(0px,0px) rotate(-6deg)}49%{transform:translate(0px,0px) rotate(5deg)}50%{transform:translate(0px,0px) rotate(-4deg)}52%{transform:translate(0px,0px) rotate(0deg)}78%{transform:translate(0px,0px) rotate(0deg)}81%{transform:translate(0px,-9px) rotate(-3deg)}85%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes enter{0%{transform:translate(0px,0px) rotate(0deg)}77%{transform:translate(0px,0px) rotate(0deg)}78%{transform:translate(0px,3px) rotate(0deg)}80%{transform:translate(0px,0px) rotate(0deg)}100%{transform:translate(0px,0px) rotate(0deg)}}
+@keyframes cmd0{0%{opacity:1}15%{opacity:0}66%{opacity:1}68%{opacity:0}97%{opacity:1}100%{opacity:1}}
+@keyframes cmd1{0%{opacity:0}15%{opacity:1}20%{opacity:0}68%{opacity:1}70%{opacity:0}100%{opacity:0}}
+@keyframes cmd2{0%{opacity:0}20%{opacity:1}25%{opacity:0}70%{opacity:1}72%{opacity:0}100%{opacity:0}}
+@keyframes cmd3{0%{opacity:0}25%{opacity:1}31%{opacity:0}72%{opacity:1}74%{opacity:0}100%{opacity:0}}
+@keyframes cmd4{0%{opacity:0}31%{opacity:1}47%{opacity:0}74%{opacity:1}79%{opacity:0}100%{opacity:0}}
 @media(prefers-reduced-motion:no-preference){
-.progress{transform-origin:69px 120px;animation:loadbar 12s linear infinite}
+.cmd0{animation:cmd0 12s steps(1,end) infinite}
+.cmd1{animation:cmd1 12s steps(1,end) infinite}
+.cmd2{animation:cmd2 12s steps(1,end) infinite}
+.cmd3{animation:cmd3 12s steps(1,end) infinite}
+.cmd4{animation:cmd4 12s steps(1,end) infinite}
+
 .peek{animation:peek 12s ease-in-out infinite}
 .happy{animation:happy 12s ease-in-out infinite}
 .seal{transform-origin:280px 192px;animation:seal 12s ease-in-out infinite}
 .specs{transform-origin:280px 128px;animation:specs 12s ease-in-out infinite}
-.temple{animation:temple 12s ease-in-out infinite}
-.eyes{transform-origin:280px 130px;animation:eyes 12s ease-in-out infinite}
-.yaw{transform-origin:280px 128px;animation:yaw 12s ease-in-out infinite}
-.run{animation:run 12s ease-in-out infinite}
-.err{animation:err 12s ease-in-out infinite}
-.fix{animation:fix 12s ease-in-out infinite}
+.err{animation:err 12s steps(1,end) infinite}
 .left{transform-origin:190px 178px;animation:left 12s ease-in-out infinite}
 .right{transform-origin:370px 178px;animation:right 12s ease-in-out infinite}
 .code{animation:code 12s ease-in-out infinite}
 .glow{animation:glow 12s ease-in-out infinite}
 .fault{animation:fault 12s ease-in-out infinite}
-.ok{animation:ok 12s ease-in-out infinite}
+.ok{animation:ok 12s steps(1,end) infinite}
 .berry{transform-origin:105px 180px;animation:berry 12s ease-in-out infinite}
 .enter{animation:enter 12s ease-in-out infinite}
 }
@@ -64,9 +63,7 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 <text class="shine" x="217 238 266 294 301 315 329 343 154 399 413 91 119 469 91 98 112 455 476 483 84 91 455 91 112 469 105 140 434 119 154 168 189 196 217 224 266 287 322 350" y="156 156 156 156 156 156 156 156 167 167 167 178 178 178 189 189 189 189 189 189 200 200 200 211 211 211 222 222 222 233 233 233 244 244 244 244 244 244 244 244">*...~.*::#+x.x.:=..:.#.*~:#x+~+.#~+:x.##</text>
 <text class="milk" x="49 56 63 70 77 84 91 98 105 112 119 126 133 140 147 154 161 168 175 182 189 196 203 210 217 224 231 238 245 252 259 266 273 280 287 294 301 308 315 322 329 336 343 350 357 364 371 378 385 392 399 406 413 420 427 434 441 448 455 462 469 476 483 490 497 504 511" y="208.99999999999997 223.41433961059437 229.2275394375788 233.57926963658133 237.15554330707255 240.223960684782 242.92261489998805 245.3339904406422 247.51208771162857 249.4945665164522 251.30893420640936 252.97600355749586 254.51196373455232 255.92968970642391 257.2396070442843 258.4502839072983 259.56884859394705 260.60129161757857 261.5526890269845 262.427370609185 263.22904863018687 263.9609177446923 264.62573345334175 265.2258743283313 265.7633917646585 266.24005000129364 266.65735844237753 267.01659779610236 267.31884117501244 267.5649710239632 267.75569253237234 267.8915440259416 267.9729047058041 268.0 267.9729047058041 267.8915440259416 267.75569253237234 267.5649710239632 267.31884117501244 267.01659779610236 266.65735844237753 266.24005000129364 265.7633917646585 265.2258743283313 264.62573345334175 263.9609177446923 263.22904863018687 262.427370609185 261.5526890269845 260.60129161757857 259.56884859394705 258.4502839072983 257.2396070442843 255.92968970642391 254.51196373455232 252.97600355749586 251.30893420640936 249.4945665164522 247.51208771162857 245.3339904406422 242.92261489998805 240.223960684782 237.15554330707255 233.57926963658133 229.2275394375788 223.41433961059437 208.99999999999997">=====---------------------------------------------------------=====</text>
 <ellipse cx="280" cy="204" rx="125" ry="21" fill="#612815" opacity=".62"/>
-<path d="M103 179C97 204 67 217 99 227S141 198 157 216Q167 229 193 226" fill="none" stroke="#241d2a" stroke-width="7" stroke-linecap="round"/>
-<path d="M103 179C97 204 67 217 99 227S141 198 157 216Q167 229 193 226" fill="none" stroke="#816775" stroke-width="1.7" stroke-linecap="round"/>
-<rect x="94" y="181" width="16" height="12" rx="3" fill="#32242c"/><rect x="167" y="218" width="20" height="13" rx="3" fill="#372d39"/>
+<path d="M111 178C103 228 154 208 154 219S170 232 187 228" fill="none" stroke="#402931" stroke-width="6" stroke-linecap="round"/>
 <ellipse cx="110" cy="189" rx="42" ry="8" fill="#612815" opacity=".45"/>
 <g class="berry">
 <defs>
@@ -74,8 +71,8 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
  <radialGradient id="crt"><stop stop-color="#16483e"/><stop offset="1" stop-color="#0b2125"/></radialGradient>
 </defs>
 <path d="M104 61C48 40 15 78 42 131Q57 160 95 186Q106 195 117 186Q156 157 169 129C190 72 159 42 104 61Z" fill="url(#redShell)" stroke="#ad3230" stroke-width="3"/>
-<path d="M112 61Q96 44 110 27" fill="none" stroke="#426034" stroke-width="7" stroke-linecap="round"/>
-<path d="M112 56Q83 32 59 36Q66 54 88 59L63 70Q85 72 100 63L110 75L116 62Q131 70 149 65L126 55Q143 51 151 29Q129 29 105 56Z" fill="#659442" stroke="#45652d" stroke-width="2"/>
+<path d="M105 61Q96 44 110 27" fill="none" stroke="#426034" stroke-width="7" stroke-linecap="round"/>
+<path d="M105 56Q83 32 59 36Q66 54 88 59L63 70Q85 72 100 63L110 75L116 62Q131 70 149 65L126 55Q143 51 151 29Q129 29 105 56Z" fill="#659442" stroke="#45652d" stroke-width="2"/>
 <path d="M74 43L98 56M116 53L140 37" stroke="#aaca6f" stroke-width="3"/>
 <path d="M45 82Q48 68 62 64" stroke="#ffb59a" stroke-width="5" stroke-linecap="round" fill="none"/>
 <text x="43" y="101" class="seed" style="font-size:16px">:</text>
@@ -95,47 +92,43 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 <text x="155" y="74" class="seed" style="font-size:16px">:</text>
 <text x="83" y="75" class="seed" style="font-size:16px">:</text>
 <text x="123" y="72" class="seed" style="font-size:16px">:</text>
-<path d="M75 59Q9 92 91 178" fill="none" stroke="#ab232c" stroke-width="5" opacity=".5"/>
-<g transform="translate(115 108) skewY(7) scale(.94 1) translate(-105 -108)">
 <rect x="49" y="77" width="111" height="70" rx="16" fill="#882434"/>
 <rect x="49" y="74" width="111" height="69" rx="16" fill="#30232b" stroke="#ff9573" stroke-width="2"/>
 <rect x="55" y="80" width="99" height="57" rx="11" fill="url(#crt)"/>
 <path d="M65 86H103" stroke="#45716a" stroke-width="2" stroke-linecap="round"/>
 <circle cx="105" cy="151" r="3" fill="#ffe8ad"/>
 <g class="glow"><circle cx="105" cy="151" r="5" fill="#71ffab"/><rect x="54" y="79" width="101" height="59" rx="12" fill="none" stroke="#73ffbf" stroke-width="3"/></g>
-<g class="run">
-<text x="104" y="112" fill="#9affc7" style="font-size:28px">&gt;RUN</text>
-<rect x="69" y="120" width="71" height="7" rx="3" fill="#39665c"/>
-<rect class="progress" x="69" y="120" width="71" height="7" rx="3" fill="#7bf6ae"/></g>
+<g class="cmd0" opacity="1"><text x="104" y="117" fill="#9affc7" style="font-size:27px">&gt;_</text></g>
+<g class="cmd1" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">G_</text></g>
+<g class="cmd2" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">GE_</text></g>
+<g class="cmd3" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">GET_</text></g>
+<g class="cmd4" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:24px">GET /</text></g>
+
 <g class="err">
 <rect x="55" y="80" width="99" height="57" rx="11" fill="#721e26" stroke="#ff8b6b" stroke-width="2"/>
-<text x="104" y="119" style="font-size:30px" fill="#ffdfab">ERR!</text></g>
-<g class="fix"><text x="104" y="118" style="font-size:28px" fill="#ffdc87">&gt;FIX</text></g>
-<g class="ok"><path d="M67 108L75 116L89 98" fill="none" stroke="#87ffc1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="119" y="120" style="font-size:34px" fill="#87ffc1">OK</text></g>
-</g></g>
+<text x="104" y="119" style="font-size:39px" fill="#ffdfab">500</text></g>
+
+<g class="ok"><text x="104" y="121" style="font-size:39px" fill="#87ffc1">200</text></g>
+</g>
 <g class="seal">
 <path fill="url(#cream)" d="M178 143Q169 131 182 113Q176 96 195 84Q193 68 215 57Q217 45 250 39Q265 16 289 33Q305 38 321 37Q342 40 344 56Q368 61 369 84Q388 99 380 116Q395 132 382 150Q390 168 370 178Q349 209 280 209Q215 211 194 179Q170 168 178 143Z"/>
 <text class="soft" x="262.5 269.5 276.5 283.5 290.5 297.5 241.5 248.5 255.5 297.5 304.5 311.5 318.5 231.0 266.0 273.0 280.0 287.0 294.0 245.0 252.0 259.0 294.0 301.0 308.0 315.0 231.0 238.0 315.0 322.0 329.0 217.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 217.0 224.0 231.0 238.0 245.0 308.0 315.0 322.0 329.0 336.0 259.0 266.0 273.0 280.0 287.0 294.0 350.0 203.0 210.0 217.0 343.0 350.0 357.0 203.0 357.0 203.0 357.0 210.0 217.0 343.0 350.0" y="32.8 32.8 32.8 32.8 32.8 32.8 43.8 43.8 43.8 43.8 43.8 43.8 43.8 54.8 54.8 54.8 54.8 54.8 54.8 65.8 65.8 65.8 65.8 65.8 65.8 65.8 76.8 76.8 76.8 76.8 76.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 142.8 142.8 175.8 175.8 186.8 186.8 186.8 186.8">.-~~-..-~~--.~.---..-~~--..~~-.._..--.._~~--.~--~~~----~.~-..-~........</text>
 <text class="milk" x="234.5 325.5 332.5 339.5 210.0 217.0 224.0 336.0 343.0 350.0 203.0 210.0 350.0 357.0 196.0 203.0 210.0 350.0 357.0 364.0 196.0 203.0 210.0 350.0 357.0 364.0 189.0 196.0 364.0 371.0 189.0 196.0 203.0 357.0 364.0 371.0 182.0 189.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 182.0 196.0 364.0 378.0 182.0 189.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 189.0 196.0 203.0 357.0 364.0 371.0 196.0 203.0 210.0 217.0 224.0 231.0 238.0 245.0 252.0 308.0 315.0 322.0 329.0 336.0 343.0 350.0 357.0 364.0 217.0 224.0 231.0 238.0 245.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 308.0 315.0 322.0 329.0 336.0 343.0" y="43.8 43.8 43.8 43.8 54.8 54.8 54.8 54.8 54.8 54.8 65.8 65.8 65.8 65.8 76.8 76.8 76.8 76.8 76.8 76.8 87.8 87.8 87.8 87.8 87.8 87.8 98.8 98.8 98.8 98.8 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 131.8 131.8 131.8 131.8 131.8 131.8 142.8 142.8 142.8 142.8 153.8 153.8 153.8 153.8 164.8 164.8 164.8 164.8 164.8 164.8 175.8 175.8 175.8 175.8 175.8 175.8 186.8 186.8 186.8 186.8 186.8 186.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8">_.__.-~~-..++..-~~-.(+..+).++.(+.~+).++.(+..+)(~~)(++)(~..~)(+--+)(~--~)~+::..______..::+~~-==+::.....::+==-~</text>
-<g id="face" class="yaw">
+<g id="face">
 <text class="milk" x="259.0 301.0" y="116.4 116.4">..</text>
-<g class="eyes">
 <g class="happy">
 <ellipse cx="245" cy="131" rx="8" ry="6.8" fill="#352227"/><circle cx="243" cy="129" r="2.1" fill="#fff"/>
 <ellipse cx="315" cy="131" rx="8" ry="6.8" fill="#352227"/><circle cx="313" cy="129" r="2.1" fill="#fff"/>
-</g>
 </g>
 <g class="peek">
 <text class="ink" x="241.5 248.5 311.5 318.5" y="135.65 135.65 135.65 135.65">/\/\</text>
 </g>
 <text class="pink" x="224.0 231.0 238.0 322.0 329.0 336.0" y="146.1 146.1 146.1 146.1 146.1 146.1">//////</text>
 <ellipse cx="280" cy="142" rx="6.5" ry="4.7" fill="#352227"/><circle cx="278" cy="140" r="1.6" fill="#fff"/>
-<text class="ink" x="231.0 238.0 245.0 252.0 266.0 273.0 280.0 287.0 294.0 308.0 315.0 322.0 329.0" y="157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1">----(_._)----</text>
+<text class="ink" x="231.0 238.0 245.0 252.0 266.0 273.0 280.0 287.0 294.0 308.0 315.0 322.0 329.0 273.0 280.0 287.0" y="157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 168.65 168.65 168.65">----(_._)----\_/</text>
 <text class="milk" x="238.0 245.0 252.0 308.0 315.0 322.0" y="168.1 168.1 168.1 168.1 168.1 168.1">.-~~-.</text>
-<path d="M270 164Q280 176 290 164" fill="none" stroke="#482a26" stroke-linecap="round" stroke-width="3"/><g class="peek"><path d="M267 162Q280 166 293 162Q290 179 280 179Q270 179 267 162" fill="#492126"/><path d="M273 174Q280 168 287 174Q280 182 273 174" fill="#f89082"/></g>
 <g class="specs">
-<path class="temple" d="M349 124L404 113" stroke="#271f25" stroke-width="5" stroke-linecap="round"/><path d="M205 122L218 126 M272 127Q280 121 288 127 M342 126L355 122" fill="none" stroke="#271f25" stroke-width="6" stroke-linecap="round"/>
+<path d="M205 122L218 126 M272 127Q280 121 288 127 M342 126L355 122" fill="none" stroke="#271f25" stroke-width="6" stroke-linecap="round"/>
 <circle cx="245" cy="128" r="27" fill="#aad5db" fill-opacity=".13" stroke="#271f25" stroke-width="5.5"/>
  <path d="M228 121q3 -8 12 -10" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/>
  <g class="code"><circle cx="245" cy="128" r="24" fill="#36dda8" opacity=".16"/>
@@ -147,7 +140,7 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 </g>
 </g>
 </g>
-<g class="board" transform="rotate(4 280 222)">
+<g class="board">
 <path d="M177 234L196 199H364L383 234V242L377 246H183L177 242Z" fill="#2d2631"/>
 <path d="M181 235L199 196H361L379 235Z" fill="#645967" stroke="#2d2631" stroke-width="4" stroke-linejoin="round"/>
 <rect x="204" y="201" width="12" height="8" rx="2" fill="#fff1d4"/>

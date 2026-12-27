@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/strawberry-terminal.svg" width="340" alt="A whipped cream seal types at a wired strawberry terminal, then turns to smile and adjusts its glasses.">
+  <img src="./assets/seal-http.svg" width="340" alt="A seal in round glasses types GET / on a strawberry computer, gets HTTP 500, then retries successfully with HTTP 200.">
 </p>
 
 <h2 align="center">Hey, I'm John Nguyen :)</h2>
