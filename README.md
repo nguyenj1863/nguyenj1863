@@ -1,12 +1,15 @@
-<img align="right" src="./assets/butterfly.svg" width="128" alt="An orange ASCII butterfly gently flapping its wings">
+<p align="center">
+  <a href="https://nguyenj1863s-projects.vercel.app/"><img src="./assets/seal.svg" width="340" alt="A whipped cream seal blinking next to a strawberry on crème brûlée. Visit John's portfolio."></a>
+</p>
 
-### Hey, I'm John Nguyen :)
+<h2 align="center">Hey, I'm John Nguyen :)</h2>
 
-I study computer science at the University of Guelph.
+<p align="center">
+  Computer Science at the University of Guelph<br>
+  <a href="https://nguyenj1863s-projects.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/john-nguyen-a778b420b/">LinkedIn</a>
+</p>
 
 I worked on AI tools for searching scanned documents at Karbon Digital and built dashboards to track downtime across nine production lines at Kal-Polymers.
-
-[Portfolio](https://nguyenj1863s-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/john-nguyen-a778b420b/)
 
 ### Hackathon projects
 

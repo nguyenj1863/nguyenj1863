@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" width="560" height="392" role="img">
+<title>Whipped cream seal on crème brûlée</title>
+<style>
+text {font: bold 12px "DejaVu Sans Mono",monospace; text-anchor:middle}
+.ink{fill:#382c30}.milk{fill:#8f7770}.soft{fill:#c4aca0}.light{fill:#e1cec0}.gold{fill:#db8023}.sugar{fill:#984423}.red{fill:#d23437}.leaf{fill:#50823a}.seed{fill:#ffad41}.pink{fill:#e27771}
+@media(prefers-color-scheme:dark){
+.ink{fill:#fff5df}.milk{fill:#fff2dc}.soft{fill:#e2cabb}.light{fill:#bba49b}.gold{fill:#ffc063}.sugar{fill:#e77b35}.red{fill:#ff5b55}.leaf{fill:#9cc966}.seed{fill:#ffdc87}.pink{fill:#ff9a95}}
+.closed{opacity:0}
+@keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glance{0%,48%,90%,100%{transform:translateX(0)}58%,80%{transform:translateX(-9px)}}
+@keyframes blink{0%,29%,33%,83%,87%,100%{opacity:1}30%,32%,84%,86%{opacity:0}}
+@keyframes shut{0%,29%,33%,83%,87%,100%{opacity:0}30%,32%,84%,86%{opacity:1}}
+@keyframes twinkle{0%,65%,100%{opacity:.15}80%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+#seal{animation:breathe 3s ease-in-out infinite}
+#face{animation:glance 6s ease-in-out infinite}
+.open{animation:blink 6s infinite}
+.closed{animation:shut 6s infinite}
+.star{animation:twinkle 3s infinite}
+.star2{animation:twinkle 3s -1.5s infinite}
+}
+</style>
+<text class="soft" x="161 168 175 385 392 399 406 413" y="178">.-:.+.:+</text>
+<text class="milk" x="420 427 434" y="178">#=#</text>
+<text class="milk" x="77 84 91 469 476 483" y="189">=##%#%</text>
+<text class="soft" x="98 105 448 455 462" y="189">-+..+</text>
+<text class="sugar" x="441" y="189">+</text>
+<text class="milk" x="49 56 63 497 504 511" y="200">%%=%==</text>
+<text class="soft" x="70 77 483 490" y="200">:+.+</text>
+<text class="gold" x="84 91 98 434 441 448 455 462 469 476" y="200">x#=#*x*+~+</text>
+<text class="sugar" x="105" y="200">+</text>
+<text class="milk" x="35 42 518 525" y="211">===%</text>
+<text class="soft" x="49 56 63 497 504 511" y="211">..+-..</text>
+<text class="gold" x="70 77 91 98 105 112 119 126 434 441 448 455 462 469 476 483" y="211">x~+*#%*:xx%::#+:</text>
+<text class="sugar" x="84 490" y="211">+:</text>
+<text class="milk" x="35 42 518 525" y="222">==%=</text>
+<text class="soft" x="49 56 504 511" y="222">+.+-</text>
+<text class="gold" x="63 70 77 84 91 98 105 119 126 133 427 434 441 448 455 469 483 497" y="222">*x++=#+x+=%##+%+=~</text>
+<text class="sugar" x="112 462 476 490" y="222">*%#+</text>
+<text class="milk" x="35 42 518 525" y="233">%=%=</text>
+<text class="soft" x="49 56 63 497 504 511" y="233">::-+..</text>
+<text class="gold" x="70 77 84 91 98 105 119 126 133 154 168 182 189 196 203 210 217 224 231 245 259 266 280 287 294 308 315 329 336 343 350 357 385 392 399 406 413 420 427 434 441 462 469 476 483 490" y="233">x~=+#%*x:~:~#~+~x#~x:x+x*+*=:%~x+##+::*#%+:**:</text>
+<text class="sugar" x="112 140 147 161 175 238 252 273 301 322 364 371 378 448 455" y="233">:=+:+%=:+#~:+#%</text>
+<text class="milk" x="49 56 63 497 504 511" y="244">##=#%%</text>
+<text class="soft" x="70 77 483 490" y="244">.++-</text>
+<text class="gold" x="84 91 98 112 119 126 133 140 147 154 161 168 175 182 196 210 217 224 245 252 259 266 273 287 294 308 315 322 329 336 350 357 385 392 399 406 420 434 441 455 462 469 476" y="244">~x=+=*:~+x%:#=+#+#:~+#=~+=+++%x+#*x~*=**xxx</text>
+<text class="sugar" x="105 189 203 231 238 280 301 343 364 371 378 413 427 448" y="244">++~*+#=*#%*x~~</text>
+<text class="milk" x="49 56 77 84 91 469 476 483 504 511" y="255">##=%%#%###</text>
+<text class="soft" x="63 70 98 105 112 448 455 462 490 497" y="255">--+:+:++--</text>
+<text class="gold" x="119 133 140 147 154 161 175 189 203 210 224 231 238 245 252 266 273 280 287 308 315 329 336 357 364 371 378 385 392 399 406 413 420 434 441" y="255">+++:~++==:%+~%~=~%#+=x#**=+~+x+:#x*</text>
+<text class="sugar" x="126 168 182 196 217 259 294 301 322 343 350 427" y="255">#*#~%+x#%:=~</text>
+<text class="milk" x="56 63 126 133 140 420 427 434 497 504" y="266">#==%%==#=#</text>
+<text class="soft" x="70 77 84 91 98 105 112 119 147 154 161 168 175 385 392 399 406 413 441 448 455 462 469 476 483 490" y="266">--------:.-::+-..:--------</text>
+<text class="gold" x="182 189 196 210 224 231 238 245 259 266 273 280 287 294 301 308 315 322 329 336 343 350 357 364 371" y="266">:#=:%x+=%:=#%+%=~+*:+~x~+</text>
+<text class="sugar" x="203 217 252 378" y="266">#x=#</text>
+<text class="milk" x="56 63 84 91 98 231 238 245 252 259 266 273 280 287 294 301 308 315 322 329 462 469 476 497 504" y="277">##===#==#%##%%==%##%===##</text>
+<text class="light" x="70" y="277">|</text>
+<text class="soft" x="105 112 119 126 133 140 147 154 161 168 175 182 189 196 203 210 217 224 336 343 350 357 364 371 378 385 392 399 406 413 420 427 434 441 448 455 483 490" y="277">------------------------------------:|</text>
+<text class="milk" x="63 133 140 147 154 161 399 406 413 420 427 497" y="288">#==========#</text>
+<text class="light" x="70 91 112" y="288">|||</text>
+<text class="soft" x="168 175 182 189 196 203 210 217 224 231 238 245 252 259 266 273 280 287 294 301 308 315 322 329 336 343 350 357 364 371 378 385 392 434 441 448 455 462 469 476 483 490" y="288">---------------------------------|:|:|||:|</text>
+<text class="milk" x="63 70 238 245 252 259 266 273 280 287 294 301 308 315 322 490 497" y="299">##=============##</text>
+<text class="light" x="91 112 133 154 175 196 217 343" y="299">||||||||</text>
+<text class="soft" x="364 385 406 420 427 434 441 448 455 462 469 476 483" y="299">||||||:|:|||:</text>
+<text class="milk" x="70 490" y="310">##</text>
+<text class="light" x="91 112 133 154 175 196 217 238 259 280 301 322 343" y="310">|||||||||||||</text>
+<text class="soft" x="364 385 406 420 427 434 441 448 455 462 469 476 483" y="310">||||||:|:|||:</text>
+<text class="milk" x="70 490" y="321">##</text>
+<text class="light" x="91 112 133 154 175 196 217 238 259 280 301 322 343" y="321">|||||||||||||</text>
+<text class="soft" x="364 385 406 420 427 434 441 448 455 462 469 476 483" y="321">||||||:|:|||:</text>
+<text class="milk" x="77 483" y="332">##</text>
+<text class="light" x="91 112 133 154 175 196 217 238 259 280 301 322 343" y="332">|||||||||||||</text>
+<text class="soft" x="364 385 406 420 427 434 441 448 455 462 469 476" y="332">||||||:|:|||</text>
+<text class="milk" x="84 91 469 476" y="343">####</text>
+<text class="light" x="112 133 154 175 196 217 238 259 280 301 322 343" y="343">||||||||||||</text>
+<text class="soft" x="364 385 406 420 427 434 441 448 455 462" y="343">||||||:|:|</text>
+<text class="milk" x="98 105 112 119 441 448 455 462" y="354">########</text>
+<text class="light" x="133 154 175 196 217 238 259 280 301 322 343" y="354">|||||||||||</text>
+<text class="soft" x="364 385 406 420 427 434" y="354">||||||</text>
+<text class="milk" x="126 133 140 147 154 161 168 175 182 189 371 378 385 392 399 406 413 420 427 434" y="365">####################</text>
+<text class="light" x="196 217 238 259 280 301 322 343" y="365">||||||||</text>
+<text class="soft" x="364" y="365">|</text>
+<text class="milk" x="189 196 203 210 217 224 231 238 245 252 259 266 273 280 287 294 301 308 315 322 329 336 343 350 357 364 371" y="376">###########################</text>
+<g id="berry">
+<text class="leaf" x="119 140 154" y="79">\|/</text>
+<text class="leaf" x="105 112 126 140 147 154 161" y="90">\_\|/_/</text>
+<text class="leaf" x="112 119 126 133 140 147 154" y="101">_\VvV/_</text>
+<text class="red" x="105 112 119 126 133 140 147 154 161" y="112">/#######\</text>
+<text class="red" x="98 105 112 126 133 147 154 161 168" y="123">/#######\</text>
+<text class="seed" x="119 140" y="123">..</text>
+<text class="red" x="91 98 112 119 126 140 147 161 168 175" y="134">|########|</text>
+<text class="seed" x="105 133 154" y="134">...</text>
+<text class="red" x="91 98 105 112 126 133 140 154 161 168 175" y="145">|#########|</text>
+<text class="seed" x="119 147" y="145">..</text>
+<text class="red" x="98 112 119 126 140 147 154 168" y="156">\######/</text>
+<text class="seed" x="105 133 161" y="156">...</text>
+<text class="red" x="105 112 126 133 140 154 161" y="167">\#####/</text>
+<text class="seed" x="119 147" y="167">..</text>
+<text class="red" x="112 119 126 133 147 154" y="178">\####/</text>
+<text class="seed" x="140" y="178">.</text>
+<text class="red" x="119 126 133 140 147" y="189">\###/</text>
+<text class="red" x="126 133 140" y="200">\#/</text>
+</g>
+<g transform="translate(280 0) scale(1 1) translate(-280 0)">
+<text class="milk" x="378 385 392 399 406 413" y="189">~##+..</text>
+<text class="milk" x="413 420 427 434" y="200">~+#.</text>
+<text class="milk" x="371 378 434" y="211">.+#</text>
+<text class="milk" x="378 385 392 399 406 413 420 427 434" y="222">~+#####+~</text>
+</g>
+<g transform="translate(280 0) scale(-1 1) translate(-280 0)">
+<text class="milk" x="378 385 392 399 406 413" y="189">~##+..</text>
+<text class="milk" x="413 420 427 434" y="200">~+#.</text>
+<text class="milk" x="371 378 434" y="211">.+#</text>
+<text class="milk" x="378 385 392 399 406 413 420 427 434" y="222">~+#####+~</text>
+</g>
+<text class="soft" x="196.0 203.0 210.0 217.0 224.0 231.0 329.0 336.0 343.0 350.0 357.0 364.0" y="211">~++:....:++~</text>
+<text class="sugar" x="210.0 217.0 224.0 231.0 238.0 245.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 308.0 315.0 322.0 329.0 336.0 343.0 350.0" y="222">~+::.._________..::+~</text>
+<text class="milk" x="196.0 203.0 357.0 364.0" y="200">.++.</text>
+<g id="seal">
+<text class="milk" x="262.5 269.5 276.5 283.5 290.5 297.5" y="35">_.--._</text>
+<text class="milk" x="234.5 241.5 248.5 311.5 318.5 325.5" y="46">_.-.__</text>
+<text class="soft" x="255.5 262.5 297.5 304.5" y="46">~~~-</text>
+<text class="milk" x="217.0 224.0 231.0 329.0 336.0 343.0" y="57">.-~~-.</text>
+<text class="soft" x="259.0 266.0 273.0 280.0 287.0 294.0" y="57">.-~~-.</text>
+<text class="milk" x="206.5 213.5 346.5 353.5" y="68">.++.</text>
+<text class="soft" x="241.5 248.5 255.5 304.5 311.5 318.5" y="68">.~~~-.</text>
+<text class="milk" x="196.0 203.0 357.0 364.0" y="79">.++.</text>
+<text class="soft" x="224.0 231.0 259.0 266.0 273.0 280.0 322.0 329.0" y="79">.~.--.~.</text>
+<text class="milk" x="196.0 203.0 350.0 357.0 364.0" y="90">(+.+)</text>
+<text class="soft" x="238.0 245.0 252.0 287.0 294.0 301.0" y="90">.-~~-.</text>
+<text class="milk" x="192.5 199.5 206.5 360.5 367.5" y="101">.+~+.</text>
+<text class="soft" x="213.5 220.5 332.5 339.5 346.5" y="101">-..-~</text>
+<text class="milk" x="189.0 371.0" y="112">()</text>
+<text class="soft" x="210.0 217.0 343.0 350.0" y="112">.~~.</text>
+<text class="milk" x="189.0 196.0 364.0 371.0" y="123">(++)</text>
+<text class="milk" x="189.0 196.0 203.0 357.0 364.0 371.0" y="134">(~..~)</text>
+<text class="milk" x="189.0 196.0 364.0 371.0" y="145">(++)</text>
+<text class="milk" x="189.0 196.0 203.0 357.0 364.0 371.0" y="156">(~..~)</text>
+<text class="milk" x="196.0 203.0 210.0 350.0 357.0 364.0" y="167">(+..+)</text>
+<text class="milk" x="203.0 210.0 217.0 343.0 350.0 357.0" y="178">(~--~)</text>
+<text class="soft" x="224.0 336.0" y="178">..</text>
+<text class="milk" x="217.0 224.0 231.0 238.0 245.0 252.0 308.0 315.0 322.0 329.0 336.0 343.0" y="189">~+..____..+~</text>
+<text class="milk" x="245.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 308.0 315.0" y="200">~~-------~~</text>
+<g id="face">
+<text class="milk" x="259.0 301.0" y="112">..</text>
+<g class="open">
+<text class="ink" x="245.0 315.0" y="134">@@</text>
+</g>
+<g class="closed">
+<text class="ink" x="245.0 315.0" y="134">--</text>
+</g>
+<text class="pink" x="238.0 245.0 315.0 322.0" y="145">////</text>
+<text class="ink" x="280.0" y="145">#</text>
+<text class="ink" x="238.0 245.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 308.0 315.0 322.0" y="156">----(_w_)----</text>
+<text class="milk" x="245.0 315.0" y="167">/\</text>
+</g>
+</g>
+<g class="star">
+<text class="gold" x="441.0 448.0 455.0" y="90">-+-</text>
+<text class="gold" x="448.0" y="79">|</text>
+<text class="gold" x="448.0" y="101">|</text>
+</g>
+<g class="star2">
+<text class="gold" x="56.0 63.0 70.0" y="57">-+-</text>
+<text class="gold" x="63.0" y="46">|</text>
+<text class="gold" x="63.0" y="68">|</text>
+</g>
+<g class="star2">
+<text class="gold" x="483.0 490.0 497.0" y="145">-+-</text>
+<text class="gold" x="490.0" y="134">|</text>
+<text class="gold" x="490.0" y="156">|</text>
+</g>
+</svg>
