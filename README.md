@@ -9,6 +9,8 @@
   <a href="https://nguyenj1863s-projects.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/john-nguyen-a778b420b/">LinkedIn</a>
 </p>
 
+I'm currently building a **study pet**.
+
 At **Karbon Digital**, I built AI tools that let people search scanned documents in plain English. At **Kal-Polymers**, I built dashboards that helped factory teams compare downtime across nine production lines.
 
 ### Hackathon projects
