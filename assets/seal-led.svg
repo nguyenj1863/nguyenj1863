@@ -23,6 +23,7 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 @keyframes cmd2{0%{opacity:0}20%{opacity:1}25%{opacity:0}70%{opacity:1}72%{opacity:0}100%{opacity:0}}
 @keyframes cmd3{0%{opacity:0}25%{opacity:1}31%{opacity:0}72%{opacity:1}74%{opacity:0}100%{opacity:0}}
 @keyframes cmd4{0%{opacity:0}31%{opacity:1}47%{opacity:0}74%{opacity:1}79%{opacity:0}100%{opacity:0}}
+@keyframes calm{0%,66%,100%{opacity:1}47%{opacity:0}}
 @media(prefers-reduced-motion:no-preference){
 .cmd0{animation:cmd0 12s steps(1,end) infinite}
 .cmd1{animation:cmd1 12s steps(1,end) infinite}
@@ -34,6 +35,7 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 .happy{animation:happy 12s ease-in-out infinite}
 .seal{transform-origin:280px 192px;animation:seal 12s ease-in-out infinite}
 .specs{transform-origin:280px 128px;animation:specs 12s ease-in-out infinite}
+.calm{animation:calm 12s steps(1,end) infinite}
 .err{animation:err 12s steps(1,end) infinite}
 .left{transform-origin:190px 178px;animation:left 12s ease-in-out infinite}
 .right{transform-origin:370px 178px;animation:right 12s ease-in-out infinite}
@@ -92,42 +94,60 @@ text {font-family:"DejaVu Sans Mono",monospace;font-weight:bold;font-size:12px; 
 <text x="155" y="74" class="seed" style="font-size:16px">:</text>
 <text x="83" y="75" class="seed" style="font-size:16px">:</text>
 <text x="123" y="72" class="seed" style="font-size:16px">:</text>
-<rect x="49" y="77" width="111" height="70" rx="16" fill="#882434"/>
-<rect x="49" y="74" width="111" height="69" rx="16" fill="#30232b" stroke="#ff9573" stroke-width="2"/>
-<rect x="55" y="80" width="99" height="57" rx="11" fill="url(#crt)"/>
-<path d="M65 86H103" stroke="#45716a" stroke-width="2" stroke-linecap="round"/>
-<circle cx="105" cy="151" r="3" fill="#ffe8ad"/>
-<g class="glow"><circle cx="105" cy="151" r="5" fill="#71ffab"/><rect x="54" y="79" width="101" height="59" rx="12" fill="none" stroke="#73ffbf" stroke-width="3"/></g>
+<defs>
+<linearGradient id="bezel" x2="0" y2="1"><stop stop-color="#ffc294"/><stop offset=".2" stop-color="#a3554e"/><stop offset="1" stop-color="#591b32"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".14"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="41" y="72" width="126" height="82" rx="19" fill="#942634"/>
+<rect x="41" y="68" width="126" height="82" rx="19" fill="url(#bezel)"/>
+<rect x="44" y="71" width="120" height="76" rx="16" fill="#29202c"/>
+<rect x="49" y="77" width="110" height="64" rx="12" fill="url(#crt)" stroke="#110f19" stroke-width="3"/>
+<path d="M58 88V85H69 M139 133H150V130" stroke="#45897c" fill="none" stroke-width="2"/>
+<circle cx="105" cy="157" r="3" fill="#ffe8ad"/>
+<g class="glow"><circle cx="105" cy="157" r="4" fill="#71ffab"/></g>
 <g class="cmd0" opacity="1"><text x="104" y="117" fill="#9affc7" style="font-size:27px">&gt;_</text></g>
 <g class="cmd1" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">G_</text></g>
 <g class="cmd2" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">GE_</text></g>
 <g class="cmd3" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:27px">GET_</text></g>
 <g class="cmd4" opacity="0"><text x="104" y="117" fill="#9affc7" style="font-size:24px">GET /</text></g>
 
-<g class="err">
-<rect x="55" y="80" width="99" height="57" rx="11" fill="#721e26" stroke="#ff8b6b" stroke-width="2"/>
-<text x="104" y="119" style="font-size:39px" fill="#ffdfab">500</text></g>
-
-<g class="ok"><text x="104" y="121" style="font-size:39px" fill="#87ffc1">200</text></g>
-</g>
+<g class="err" aria-label="HTTP 500"><rect x="49" y="77" width="110" height="64" rx="12" fill="#42141e" stroke="#ff9678" stroke-width="2"/>
+<circle cx="105" cy="157" r="4" fill="#ff9678"/>
+<path d="M56 102L71 117M71 102L56 117" fill="none" stroke="#ff9678" stroke-width="5" stroke-linejoin="round"/><g transform="translate(81 92) skewX(-3)" fill="none" stroke="#ff9678" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 20V31M3 34H15M0 3V14M3 17H15" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 20V31M3 34H15M0 3V14M3 17H15" stroke-width="4.8"/></g><g transform="translate(106 92) skewX(-3)" fill="none" stroke="#ff9678" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="4.8"/></g><g transform="translate(131 92) skewX(-3)" fill="none" stroke="#ff9678" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="4.8"/></g></g><g class="ok" aria-label="HTTP 200"><rect x="49" y="77" width="110" height="64" rx="12" fill="#06372e" stroke="#83ffcb" stroke-width="2"/>
+<circle cx="105" cy="157" r="4" fill="#83ffcb"/>
+<path d="M55 109L61 116L73 101" fill="none" stroke="#83ffcb" stroke-width="5" stroke-linejoin="round"/><g transform="translate(81 92) skewX(-3)" fill="none" stroke="#83ffcb" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 3V14M3 34H15M0 20V31M3 17H15" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 3V14M3 34H15M0 20V31M3 17H15" stroke-width="4.8"/></g><g transform="translate(106 92) skewX(-3)" fill="none" stroke="#83ffcb" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="4.8"/></g><g transform="translate(131 92) skewX(-3)" fill="none" stroke="#83ffcb" stroke-linecap="round">
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14M3 17H15" stroke-width="5" opacity=".09"/>
+<path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="8" opacity=".16"/><path d="M3 0H15M18 3V14M18 20V31M3 34H15M0 20V31M0 3V14" stroke-width="4.8"/></g></g><rect x="50" y="78" width="108" height="62" rx="11" fill="url(#glass)"/></g>
 <g class="seal">
 <path fill="url(#cream)" d="M178 143Q169 131 182 113Q176 96 195 84Q193 68 215 57Q217 45 250 39Q265 16 289 33Q305 38 321 37Q342 40 344 56Q368 61 369 84Q388 99 380 116Q395 132 382 150Q390 168 370 178Q349 209 280 209Q215 211 194 179Q170 168 178 143Z"/>
 <text class="soft" x="262.5 269.5 276.5 283.5 290.5 297.5 241.5 248.5 255.5 297.5 304.5 311.5 318.5 231.0 266.0 273.0 280.0 287.0 294.0 245.0 252.0 259.0 294.0 301.0 308.0 315.0 231.0 238.0 315.0 322.0 329.0 217.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 217.0 224.0 231.0 238.0 245.0 308.0 315.0 322.0 329.0 336.0 259.0 266.0 273.0 280.0 287.0 294.0 350.0 203.0 210.0 217.0 343.0 350.0 357.0 203.0 357.0 203.0 357.0 210.0 217.0 343.0 350.0" y="32.8 32.8 32.8 32.8 32.8 32.8 43.8 43.8 43.8 43.8 43.8 43.8 43.8 54.8 54.8 54.8 54.8 54.8 54.8 65.8 65.8 65.8 65.8 65.8 65.8 65.8 76.8 76.8 76.8 76.8 76.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 87.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 98.8 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 142.8 142.8 175.8 175.8 186.8 186.8 186.8 186.8">.-~~-..-~~--.~.---..-~~--..~~-.._..--.._~~--.~--~~~----~.~-..-~........</text>
 <text class="milk" x="234.5 325.5 332.5 339.5 210.0 217.0 224.0 336.0 343.0 350.0 203.0 210.0 350.0 357.0 196.0 203.0 210.0 350.0 357.0 364.0 196.0 203.0 210.0 350.0 357.0 364.0 189.0 196.0 364.0 371.0 189.0 196.0 203.0 357.0 364.0 371.0 182.0 189.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 182.0 196.0 364.0 378.0 182.0 189.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 182.0 189.0 196.0 364.0 371.0 378.0 189.0 196.0 203.0 357.0 364.0 371.0 196.0 203.0 210.0 217.0 224.0 231.0 238.0 245.0 252.0 308.0 315.0 322.0 329.0 336.0 343.0 350.0 357.0 364.0 217.0 224.0 231.0 238.0 245.0 252.0 259.0 266.0 273.0 280.0 287.0 294.0 301.0 308.0 315.0 322.0 329.0 336.0 343.0" y="43.8 43.8 43.8 43.8 54.8 54.8 54.8 54.8 54.8 54.8 65.8 65.8 65.8 65.8 76.8 76.8 76.8 76.8 76.8 76.8 87.8 87.8 87.8 87.8 87.8 87.8 98.8 98.8 98.8 98.8 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 109.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 120.80000000000001 131.8 131.8 131.8 131.8 131.8 131.8 142.8 142.8 142.8 142.8 153.8 153.8 153.8 153.8 164.8 164.8 164.8 164.8 164.8 164.8 175.8 175.8 175.8 175.8 175.8 175.8 186.8 186.8 186.8 186.8 186.8 186.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 197.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8 208.8">_.__.-~~-..++..-~~-.(+..+).++.(+.~+).++.(+..+)(~~)(++)(~..~)(+--+)(~--~)~+::..______..::+~~-==+::.....::+==-~</text>
 <g id="face">
 <text class="milk" x="259.0 301.0" y="116.4 116.4">..</text>
-<g class="happy">
+<g class="calm"><g class="happy">
 <ellipse cx="245" cy="131" rx="8" ry="6.8" fill="#352227"/><circle cx="243" cy="129" r="2.1" fill="#fff"/>
 <ellipse cx="315" cy="131" rx="8" ry="6.8" fill="#352227"/><circle cx="313" cy="129" r="2.1" fill="#fff"/>
 </g>
 <g class="peek">
 <text class="ink" x="241.5 248.5 311.5 318.5" y="135.65 135.65 135.65 135.65">/\/\</text>
 </g>
-<text class="pink" x="224.0 231.0 238.0 322.0 329.0 336.0" y="146.1 146.1 146.1 146.1 146.1 146.1">//////</text>
+</g><text class="pink" x="224.0 231.0 238.0 322.0 329.0 336.0" y="146.1 146.1 146.1 146.1 146.1 146.1">//////</text>
 <ellipse cx="280" cy="142" rx="6.5" ry="4.7" fill="#352227"/><circle cx="278" cy="140" r="1.6" fill="#fff"/>
-<text class="ink" x="231.0 238.0 245.0 252.0 266.0 273.0 280.0 287.0 294.0 308.0 315.0 322.0 329.0 273.0 280.0 287.0" y="157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 168.65 168.65 168.65">----(_._)----\_/</text>
+<text class="ink" x="231.0 238.0 245.0 252.0 266.0 273.0 280.0 287.0 294.0 308.0 315.0 322.0 329.0" y="157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1 157.1">----(_._)----</text><path class="calm" d="M270 164Q280 177 290 164" stroke="#482923" fill="none" stroke-width="3.5" stroke-linecap="round"/>
 <text class="milk" x="238.0 245.0 252.0 308.0 315.0 322.0" y="168.1 168.1 168.1 168.1 168.1 168.1">.-~~-.</text>
-<g class="specs">
+<g class="err"><ellipse cx="245" cy="132" rx="12" ry="13" fill="#fff" stroke="#412b25" stroke-width="2.5"/><ellipse cx="242" cy="133" rx="5.6" ry="7.4" fill="#342329"/><circle cx="240" cy="130" r="2" fill="white"/><ellipse cx="315" cy="132" rx="12" ry="13" fill="#fff" stroke="#412b25" stroke-width="2.5"/><ellipse cx="312" cy="133" rx="5.6" ry="7.4" fill="#342329"/><circle cx="310" cy="130" r="2" fill="white"/>
+<path d="M230 96Q245 97 257 85 M303 85Q315 97 330 96 M269 171Q280 157 291 171" fill="none" stroke="#533327" stroke-width="5" stroke-linecap="round"/>
+<path d="M357 88C351 101 345 104 346 112A11 11 0 0 0 368 112C368 103 361 97 357 88Z" fill="#76cdf7" stroke="#3387aa" stroke-width="2"/><path d="M351 111L354 105" stroke="white" stroke-linecap="round" stroke-width="3"/></g><g class="specs">
 <path d="M205 122L218 126 M272 127Q280 121 288 127 M342 126L355 122" fill="none" stroke="#271f25" stroke-width="6" stroke-linecap="round"/>
 <circle cx="245" cy="128" r="27" fill="#aad5db" fill-opacity=".13" stroke="#271f25" stroke-width="5.5"/>
  <path d="M228 121q3 -8 12 -10" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/>
