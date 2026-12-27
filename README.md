@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/seal-debug.svg" width="340" alt="A seal in round glasses types GET / on a strawberry computer, worries at HTTP 500, types a fix as smoke rises from the keyboard, then smiles at HTTP 200.">
+  <a href="https://nguyenj1863s-projects.vercel.app/" title="Visit John Nguyen’s portfolio">
+    <img src="./assets/seal-debug.svg" width="340" alt="Visit John Nguyen’s portfolio. A seal in round glasses types GET / on a strawberry computer, worries at HTTP 500, types a fix as smoke rises from the keyboard, then smiles at HTTP 200.">
+  </a>
 </p>
 
 <h2 align="center">Hey, I'm John Nguyen :)</h2>
