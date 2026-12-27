@@ -9,12 +9,12 @@
   <a href="https://nguyenj1863s-projects.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/john-nguyen-a778b420b/">LinkedIn</a>
 </p>
 
-I worked on AI tools for searching scanned documents at Karbon Digital and built dashboards to track downtime across nine production lines at Kal-Polymers.
+At **Karbon Digital**, I built AI tools that let people search scanned documents in plain English. At **Kal-Polymers**, I built dashboards that helped factory teams compare downtime across nine production lines.
 
 ### Hackathon projects
 
-- **[Chromaticity](https://github.com/nguyenj1863/Chromaticity)** is a fitness game you play by moving in front of your webcam. We used TensorFlow.js to track your movements.
-- **[Aasha](https://github.com/arjunmenon17/Aasha)** lets patients check in by text during and after pregnancy. It uses previous replies to flag changes for health workers.
-- **[GreenShift](https://github.com/ZainNizami/GreenShift)** lets you explore how gentrification could affect green space and carbon emissions across Toronto neighbourhoods.
+- **[Chromaticity](https://github.com/nguyenj1863/Chromaticity)** is a fitness game where your body is the controller. TensorFlow.js tracks your movements through a webcam.
+- **[Aasha](https://github.com/arjunmenon17/Aasha)** helps health workers spot changes during and after pregnancy by comparing a patient’s text messages over time.
+- **[GreenShift](https://github.com/ZainNizami/GreenShift)** maps green space, rent increases, and building permits across Toronto so you can compare neighbourhoods.
 
-When I'm away from my keyboard, I'm usually sketching or looking for a new matcha spot.
+I also love sketching and finding new matcha spots.
