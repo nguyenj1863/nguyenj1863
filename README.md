@@ -13,6 +13,10 @@ I'm currently building a **study pet**.
 
 At **Karbon Digital**, I built multilingual RAG pipelines that used OCR to extract text from scanned documents, retrieved relevant passages, and generated summaries. At **Kal-Polymers**, I built dashboards that helped the finance team track market prices and production teams compare downtime across nine lines.
 
+<p align="center">
+  <img src="./assets/pixel-stack.svg" width="464" alt="Tech stack: Python, TypeScript, C++, React, Next.js, PostgreSQL, PyTorch, and Docker">
+</p>
+
 ### Hackathon projects
 
 - **[Chromaticity](https://github.com/nguyenj1863/Chromaticity)** is a fitness game where your body is the controller. TensorFlow.js tracks your movements through a webcam.
