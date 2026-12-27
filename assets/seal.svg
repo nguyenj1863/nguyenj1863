@@ -1,0 +1,617 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" width="560" height="392" role="img">
+<title>Whipped cream seal on crème brûlée</title>
+<style>
+text {font: bold 12px "DejaVu Sans Mono",monospace; text-anchor:middle}
+.ink{fill:#382c30}.milk{fill:#8f7770}.soft{fill:#c4aca0}.light{fill:#e1cec0}.gold{fill:#db8023}.sugar{fill:#984423}.red{fill:#d23437}.leaf{fill:#50823a}.seed{fill:#ffad41}.pink{fill:#e27771}
+@media(prefers-color-scheme:dark){
+.ink{fill:#fff5df}.milk{fill:#fff2dc}.soft{fill:#e2cabb}.light{fill:#bba49b}.gold{fill:#ffc063}.sugar{fill:#e77b35}.red{fill:#ff5b55}.leaf{fill:#9cc966}.seed{fill:#ffdc87}.pink{fill:#ff9a95}}
+#face .ink{font-size:14px}
+.peek,.heart{opacity:0}
+@keyframes ripple{
+ 0%,100%{transform:translate(-.45px,-1.65px)}
+ 50%{transform:translate(.45px,1.65px)}
+}
+@keyframes bounce{
+ 0%,100%{transform:translateY(0)}
+ 12%{transform:translateY(-5px) rotate(-3deg)}
+ 20%,41%{transform:scale(1.04,.93)}
+ 28%{transform:translateY(-22px) rotate(4deg)}
+ 35%{transform:scale(1.06,.9)}
+ 38%{transform:scale(.99,1.02)}
+ 48%{transform:translateY(-13px) rotate(-3deg)}
+ 55%{transform:scale(1.04,.94)}
+ 63%{transform:translateY(-4px)}
+ 73%,90%{transform:rotate(5deg)}
+ 81%{transform:rotate(3deg) translateY(-5px)}
+}
+@keyframes peek{0%,2%,20%,100%{opacity:0}4%,18%{opacity:1}}
+@keyframes happy{0%,2%,20%,100%{opacity:1}4%,18%{opacity:0}}
+@keyframes look{0%,23%,100%{transform:translate(0)}10%{transform:translate(-10px,2px)}78%{transform:translate(5px,-3px)}}
+@keyframes lift{0%,20%,35%,41%,55%,100%{transform:translateY(0)}28%{transform:translateY(-20px)}48%{transform:translateY(-12px)}}
+@keyframes wave{
+ 0%,58%,100%{transform:rotate(0)}
+ 66%,78%,90%{transform:rotate(-65deg)}
+ 72%,84%{transform:rotate(-28deg)}
+}
+@keyframes pop{
+ 0%,59%{opacity:0;transform:translate(-14px,28px) scale(.2)}
+ 67%{opacity:1;transform:translate(0,0) scale(1.12)}
+ 76%{opacity:1;transform:translate(6px,-10px) scale(.96)}
+ 92%,100%{opacity:0;transform:translate(18px,-46px) scale(.68)}
+}
+@keyframes rock{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(5deg)}}
+@keyframes twinkle{0%,100%{opacity:.2}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .r{animation:ripple 1.8s ease-in-out infinite}
+ #seal{transform-origin:280px 199px;animation:bounce 6s ease-in-out infinite}
+ #face{animation:look 6s ease-in-out infinite}
+ .happy{animation:happy 6s infinite}
+ .peek{animation:peek 6s infinite}
+ #paws{animation:lift 6s ease-in-out infinite}
+ #flipper{transform-origin:369px 191px;animation:wave 6s ease-in-out infinite}
+ .heart{transform-origin:433px 95px;animation:pop 6s infinite}
+ #berry{transform-origin:133px 196px;animation:rock 2s ease-in-out infinite}
+ .star{animation:twinkle 1.8s infinite}
+ .star2{animation:twinkle 1.8s -.9s infinite}
+}
+</style>
+<g class="r" style="animation-delay:-0.0s">
+<text class="soft" x="406 511 504 112 490 112 490 105 357 483 224 350 476 469 462 455 448 448" y="178 222 233 255 255 266 266 277 277 277 288 288 288 299 310 321 332 343">:-.+-----:--|||:||</text>
+<text class="milk" x="518 497 231 441 182 434 301" y="211 244 277 354 365 365 376">=######</text>
+<text class="gold" x="133 126 119 245 238 364 238 364" y="222 233 244 244 255 255 266 266">=x=:~*+~</text>
+<text class="sugar" x="252 378 371" y="233 233 244">=+%</text>
+<text class="light" x="91 217 343 196 322 196 322" y="299 299 299 332 332 343 343">|||||||</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="soft" x="161 413 511 497 119 112 364 490 231 357 483 476 469 462 455 455" y="178 178 233 255 266 277 277 277 288 288 288 299 310 321 332 343">.+.----|--:|||::</text>
+<text class="milk" x="525 518 504 497 238 77 448 189 308" y="211 222 244 266 277 332 354 365 376">%%%==####</text>
+<text class="gold" x="133 259 385 126 252 119 245 371 245 371" y="233 233 233 244 244 255 255 255 266 266">::+*~+%==+</text>
+<text class="sugar" x="378" y="244">*</text>
+<text class="light" x="91 217 343 196 322" y="310 310 310 354 354">|||||</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="soft" x="168 119 371 238 364 490 483 476 469 462 462" y="178 277 277 288 288 288 299 310 321 332 343">-----|:||||</text>
+<text class="milk" x="420 525 518 511 504 126 504 245 497 84 455 189 315" y="178 222 233 244 255 266 266 277 277 343 354 376 376">#=%%#=#=#####</text>
+<text class="sugar" x="140 126 252 378" y="233 255 266 266">=#=#</text>
+<text class="gold" x="266 392 133 259 385 252 378" y="233 233 244 244 244 255 255">x#:+#~+</text>
+<text class="light" x="112 91 217 343 196 322" y="288 321 321 321 365 365">||||||</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="soft" x="175 385 126 378 245 371 364 483 476 469" y="178 266 277 277 288 288 299 310 321 332">:+----|:||</text>
+<text class="milk" x="427 35 525 511 133 252 504 497 238 490 91 469 462 196 322" y="178 211 233 255 266 277 277 288 299 299 343 343 354 376 376">===#%###=######</text>
+<text class="sugar" x="147 273 259" y="233 233 255">+:+</text>
+<text class="gold" x="399 140 266 392 133 385 259" y="233 244 244 244 255 255 266">#~#*+~%</text>
+<text class="light" x="112 91 217 343 217 343" y="299 332 332 332 343 343">||||||</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="milk" x="434 49 42 35 140 259 245 497 490 476 203 329" y="178 200 211 222 266 277 299 299 310 343 376 376">#%==%%=#####</text>
+<text class="gold" x="154 280 406 147 273 399 140 266 392 266" y="233 233 233 244 244 244 255 255 255 266">~+++=x+=+:</text>
+<text class="soft" x="392 133 385 252 378 364 483 476" y="266 277 277 288 288 310 321 332">-----|:|</text>
+<text class="light" x="112 238 217 343" y="310 310 354 354">||||</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="milk" x="56 42 35 266 133 252 490 483 98 210 336" y="200 222 233 277 288 299 321 332 354 376 376">%=%#==#####</text>
+<text class="gold" x="434 287 413 154 406 147 273 399 273" y="200 233 233 244 244 255 255 255 266">#x:x~:~x=</text>
+<text class="soft" x="49 147 399 140 392 259 385 364" y="211 266 266 277 277 288 288 321">.:.----|</text>
+<text class="sugar" x="161 280" y="233 244">:#</text>
+<text class="light" x="112 238 217 343" y="321 321 365 365">||||</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="sugar" x="441 413" y="189 244">+x</text>
+<text class="milk" x="63 42 273 140 259 105 217 343" y="200 233 277 288 299 354 376 376">==#==###</text>
+<text class="gold" x="441 434 427 168 294 420 161 287 154 280 406 280" y="200 211 222 233 233 233 244 244 255 255 255 266">*x%:*:%~~%+#</text>
+<text class="soft" x="56 49 154 406 147 399 266 392 385 364 364" y="211 222 266 266 277 277 288 288 299 332 343">.+..----|||</text>
+<text class="light" x="133 112 238 112 238" y="299 332 332 343 343">|||||</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="soft" x="448 70 63 56 49 161 413 154 406 273 385 364" y="189 200 211 222 233 266 266 277 277 288 310 354">.:+.:-:---||</text>
+<text class="gold" x="448 441 434 427 168 294 420 161 287 413 287" y="200 211 222 233 244 244 244 255 255 255 266">xx#*:+*+#:%</text>
+<text class="sugar" x="175 301" y="233 233">++</text>
+<text class="milk" x="280 147 399 266 112 224 350" y="277 288 288 299 354 376 376">%===###</text>
+<text class="light" x="133 259 238" y="310 310 354">|||</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="milk" x="77 49 420 287 154 406 273 119 231 357" y="189 244 266 277 288 288 299 354 376 376">=#=%===###</text>
+<text class="soft" x="455 77 56 168 161 413 280 385 364" y="189 200 233 266 277 277 288 321 365">.+::---||</text>
+<text class="gold" x="455 70 448 63 441 182 308 434 175 420 294" y="200 211 211 222 222 233 233 233 244 255 266">*x%*#~+###+</text>
+<text class="sugar" x="301 427 168 294" y="244 244 255 255">=~*x</text>
+<text class="light" x="133 259 238" y="321 321 365">|||</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="milk" x="84 56 49 427 294 161 413 280 371 238 364" y="189 244 255 266 277 288 288 299 365 376 376">###=====###</text>
+<text class="soft" x="462 63 175 168 420 287 406 385 385" y="189 233 266 277 277 288 299 332 343">+-:---|||</text>
+<text class="gold" x="84 462 77 455 70 448 189 315 441 182 308 434 175 301" y="200 200 211 211 222 222 233 233 233 244 244 244 255 266">x+~:x+#*%===+%</text>
+<text class="sugar" x="301 427" y="255 255">#~</text>
+<text class="light" x="154 133 259 133 259" y="299 332 332 343 343">|||||</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="milk" x="91 469 63 56 56 434 301 420 287 126 378 245 371" y="189 189 244 255 266 266 277 288 299 365 365 376 376">#%=###===####</text>
+<text class="gold" x="91 469 462 77 455 70 196 315 441 308 434 182 308" y="200 200 211 222 222 233 233 244 244 255 255 266 266">#~:+%x~+*+x:=</text>
+<text class="sugar" x="84 322 448 189 182" y="211 233 233 244 255">+##+#</text>
+<text class="soft" x="175 427 168 294 406 385" y="277 277 288 288 310 354">----||</text>
+<text class="light" x="154 280 133 259" y="310 310 354 354">||||</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="soft" x="98 70 63 441 182 434 175 301 420 406" y="189 244 255 266 277 277 288 288 299 321">-.------||</text>
+<text class="milk" x="476 63 56 308 427 294 133 385 252" y="189 266 277 277 288 299 365 365 376">#=#%==###</text>
+<text class="gold" x="98 476 91 469 84 77 203 329 196 322 189 315 441 189 315" y="200 200 211 211 222 233 233 233 244 244 255 255 255 266 266">=++#+~+=++==*#~</text>
+<text class="sugar" x="462 455 448" y="222 233 244">%%~</text>
+<text class="light" x="154 280 259" y="321 321 365">|||</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="soft" x="105 483 77 70 448 70 448 189 441 182 308 434 427 420 406 406" y="189 200 244 255 255 266 266 277 277 288 288 288 299 310 332 343">+.+-:------|||||</text>
+<text class="milk" x="483 63 315 301 140 392 259" y="189 277 277 299 365 365 376">%##=###</text>
+<text class="sugar" x="105 203 196 322" y="200 244 255 255">+~~%</text>
+<text class="gold" x="98 476 91 469 84 210 336 462 329 455 196 322" y="211 211 222 222 233 233 233 233 244 244 266 266">*+=+=~:++*=+</text>
+<text class="light" x="175 154 280 154 280" y="299 332 332 343 343">|||||</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="soft" x="490 455 77 455 196 448 189 315 441 434 427 420 406" y="200 255 266 266 277 277 288 288 288 299 310 321 354">++------:||||</text>
+<text class="gold" x="105 483 98 91 217 343 469 84 210 336 462 203 329 329" y="211 211 222 233 233 233 233 244 244 244 244 255 255 266">#:#+x%:~#%x=x*</text>
+<text class="sugar" x="476 203" y="222 266">##</text>
+<text class="milk" x="77 322 63 308 147 399 266" y="255 277 288 299 365 365 376">=##=###</text>
+<text class="light" x="70 175 301 154 280" y="277 310 310 354 354">|||||</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="milk" x="497 84 329 63 315 154 406 273" y="200 255 277 299 299 365 365 376">%%%#=###</text>
+<text class="gold" x="112 105 483 98 224 350 476 91 217 469 210 336 210 336" y="211 222 222 233 233 233 233 244 244 244 255 255 266 266">%+=##~*x+x:#::</text>
+<text class="sugar" x="490 343" y="211 244">:*</text>
+<text class="soft" x="462 84 462 203 455 196 322 448 441 434 427 420 420" y="255 266 266 277 277 288 288 288 299 310 321 332 343">+------|:||||</text>
+<text class="light" x="70 175 301 280" y="288 321 321 365">||||</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="soft" x="385 497 91 469 210 336 203 329 455 448 441 434 427 427 420" y="178 211 266 266 277 277 288 288 288 299 310 321 332 343 354">.-------:|:||||</text>
+<text class="milk" x="504 91 469 84 462 70 322 161 413 280" y="200 255 255 277 277 299 299 365 365 376">=%#==#=###</text>
+<text class="gold" x="119 105 231 357 483 98 224 350 476 343" y="211 233 233 233 233 244 244 244 244 266">*%~x*=#xx+</text>
+<text class="sugar" x="112 490 217 343 217" y="222 222 255 255 266">*+%:x</text>
+<text class="light" x="196 175 301 175 301" y="299 332 332 343 343">|||||</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="soft" x="392 504 483 98 98 476 217 343 210 336 462 455 448 441 434 434 427" y="178 211 244 255 266 266 277 277 288 288 288 299 310 321 332 343 354">+.++------|:|:|||</text>
+<text class="milk" x="511 476 91 469 70 168 420 287" y="200 255 277 277 310 365 365 376">=%==####</text>
+<text class="gold" x="126 119 497 490 357 224 224 350" y="211 222 222 233 244 255 266 266">:x~:+%%~</text>
+<text class="sugar" x="112 238 364 105 231 350" y="233 233 233 244 244 255">:%~+*=</text>
+<text class="light" x="196 322 175 301" y="310 310 354 354">||||</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="soft" x="399 511 504 497 490 105 105 483 224 350 217 343 469 462 455 448 441 441 434" y="178 211 222 233 244 255 266 266 277 277 288 288 288 299 310 321 332 343 354">..++-:------||:|::|</text>
+<text class="gold" x="126 119 245 112 231 357 231 357" y="222 233 233 244 255 255 266 266">+*x++*xx</text>
+<text class="sugar" x="371 238 364" y="233 244 244">:+#</text>
+<text class="milk" x="483 98 476 70 175 427 294" y="255 277 277 321 365 365 376">#==####</text>
+<text class="light" x="91 196 322 301" y="288 321 321 365">||||</text>
+</g>
+<g id="berry">
+<g class="r" style="animation-delay:-0.0s">
+<text class="red" x="175 168 161 154 147" y="145 156 167 178 189">|////</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="leaf" x="105" y="90">\</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="leaf" x="119 112" y="79 90">\_</text>
+<text class="red" x="98 91" y="123 134">/|</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="leaf" x="112" y="101">_</text>
+<text class="red" x="105 105 98 91" y="112 123 134 145">/##|</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="leaf" x="126 119" y="90 101">\\</text>
+<text class="red" x="112 112 98" y="112 123 145">###</text>
+<text class="seed" x="105" y="134">.</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="leaf" x="140 126" y="79 101">|V</text>
+<text class="red" x="119 112 105 98" y="112 134 145 156">###\</text>
+<text class="seed" x="119" y="123">.</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="leaf" x="140 133" y="90 101">|v</text>
+<text class="red" x="126 126 119 112" y="112 123 134 145">####</text>
+<text class="seed" x="105" y="156">.</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="leaf" x="154 147 140" y="79 90 101">//V</text>
+<text class="red" x="133 133 126 112 105" y="112 123 134 156 167">####\</text>
+<text class="seed" x="119" y="145">.</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="leaf" x="154 147" y="90 101">_/</text>
+<text class="red" x="140 126 119 112" y="112 145 156 167">####</text>
+<text class="seed" x="140 133" y="123 134">..</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="leaf" x="161 154" y="90 101">/_</text>
+<text class="red" x="147 147 140 133 126 112" y="112 123 134 145 156 178">#####\</text>
+<text class="seed" x="119" y="167">.</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="red" x="154 154 147 140 126 119" y="112 123 134 145 167 178">######</text>
+<text class="seed" x="133" y="156">.</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="red" x="161 161 140 133 126 119" y="112 123 156 167 178 189">\####\</text>
+<text class="seed" x="154 147" y="134 145">..</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="red" x="168 161 154 147 140 133 126 126" y="123 134 145 156 167 178 189 200">\######\</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="red" x="168 161 154 133 133" y="134 145 156 189 200">#####</text>
+<text class="seed" x="147 140" y="167 178">..</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="red" x="175 168 154 147 140 140" y="134 145 167 178 189 200">|####/</text>
+<text class="seed" x="161" y="156">.</text>
+</g>
+</g>
+<g id="paws">
+<g transform="translate(280 0) scale(1 1) translate(-280 0)">
+<g id="flipper">
+<g class="r" style="animation-delay:-0.0s">
+<text class="milk" x="399 385" y="189 222">++</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="milk" x="406 392" y="189 222">.#</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="milk" x="413 413 399" y="189 200 222">.~#</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="milk" x="420 406" y="200 222">+#</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="milk" x="427 413" y="200 222">##</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="milk" x="434 420" y="200 222">.#</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="milk" x="434 427" y="211 222">#+</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="milk" x="434" y="222">~</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="milk" x="378 371" y="189 211">~.</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="milk" x="385 378" y="189 211">#+</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="milk" x="392 378" y="189 222">#~</text>
+</g>
+</g>
+</g>
+<g transform="translate(280 0) scale(-1 1) translate(-280 0)">
+<g class="r" style="animation-delay:-0.0s">
+<text class="milk" x="399 385" y="189 222">++</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="milk" x="406 392" y="189 222">.#</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="milk" x="413 413 399" y="189 200 222">.~#</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="milk" x="420 406" y="200 222">+#</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="milk" x="427 413" y="200 222">##</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="milk" x="434 420" y="200 222">.#</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="milk" x="434 427" y="211 222">#+</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="milk" x="434" y="222">~</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="milk" x="378 371" y="189 211">~.</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="milk" x="385 378" y="189 211">#+</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="milk" x="392 378" y="189 222">#~</text>
+</g>
+</g>
+</g>
+<g class="r" style="animation-delay:-0.0s">
+<text class="sugar" x="259.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="sugar" x="266.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="sugar" x="273.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="sugar" x="280.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="sugar" x="287.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="sugar" x="294.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="sugar" x="301.0" y="222">_</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="sugar" x="308.0" y="222">_</text>
+<text class="milk" x="196.0" y="200">.</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="soft" x="196.0" y="211">~</text>
+<text class="sugar" x="315.0" y="222">.</text>
+<text class="milk" x="203.0" y="200">+</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="soft" x="203.0 329.0" y="211 211">+.</text>
+<text class="sugar" x="322.0" y="222">.</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="soft" x="210.0 336.0" y="211 211">+.</text>
+<text class="sugar" x="329.0" y="222">:</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="soft" x="217.0 343.0" y="211 211">::</text>
+<text class="sugar" x="210.0 336.0" y="222 222">~:</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="soft" x="224.0 350.0" y="211 211">.+</text>
+<text class="sugar" x="217.0 343.0" y="222 222">++</text>
+<text class="milk" x="357.0" y="200">+</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="soft" x="231.0 357.0" y="211 211">.+</text>
+<text class="sugar" x="224.0 350.0" y="222 222">:~</text>
+<text class="milk" x="364.0" y="200">.</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="soft" x="364.0" y="211">~</text>
+<text class="sugar" x="231.0" y="222">:</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="sugar" x="238.0" y="222">.</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="sugar" x="245.0" y="222">.</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="sugar" x="252.0" y="222">_</text>
+</g>
+<g id="seal">
+<g class="r" style="animation-delay:-0.0s">
+<text class="milk" x="224.0 213.5 203.0 199.5 189.0 189.0 273.0" y="57 68 90 101 112 123 200">-+++((-</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="milk" x="234.5 231.0 346.5 206.5 196.0 189.0 280.0" y="46 57 68 101 123 134 200">_~+~+(-</text>
+<text class="soft" x="332.5" y="101">.</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="milk" x="241.5 353.5 196.0 189.0 287.0" y="46 68 134 145 200">..~(-</text>
+<text class="soft" x="224.0 213.5 339.5" y="79 101 101">.--</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="milk" x="248.5 357.0 350.0 203.0 196.0 189.0 294.0" y="46 79 90 134 145 156 200">-+..+(-</text>
+<text class="soft" x="231.0 220.5 346.5 210.0" y="79 101 101 112">~.~.</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="milk" x="262.5 364.0 357.0 196.0 301.0" y="35 79 90 156 200">_.+~-</text>
+<text class="soft" x="255.5 241.5 217.0 343.0" y="46 68 112 112">~.~~</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="milk" x="269.5 364.0 360.5 203.0 196.0 308.0 308.0" y="35 90 101 156 167 189 200">.)+.(_~</text>
+<text class="soft" x="262.5 259.0 248.5 238.0 350.0" y="46 57 68 90 112">~.~..</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="milk" x="276.5 367.5 203.0 315.0 315.0" y="35 101 167 189 200">-.+_~</text>
+<text class="soft" x="266.0 255.5 245.0" y="57 68 90">-~-</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="milk" x="283.5 364.0 357.0 210.0 203.0 322.0" y="35 123 134 167 178 189">-+..(.</text>
+<text class="soft" x="273.0 259.0 252.0" y="57 79 90">~.~</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="milk" x="290.5 371.0 371.0 364.0 210.0 329.0" y="35 112 123 134 178 189">.))~~.</text>
+<text class="soft" x="280.0 266.0 336.0" y="57 79 178">~-.</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="milk" x="297.5 371.0 364.0 357.0 350.0 217.0 343.0 336.0" y="35 134 145 156 167 178 178 189">_)+..--+</text>
+<text class="soft" x="287.0 273.0" y="57 79">--</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="soft" x="297.5 294.0 280.0 224.0" y="46 57 79 178">~...</text>
+<text class="milk" x="371.0 364.0 357.0 350.0 217.0 343.0" y="145 156 167 178 189 189">)~+~~~</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="soft" x="304.5" y="46">-</text>
+<text class="milk" x="371.0 364.0 357.0 224.0" y="156 167 178 189">)))+</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="milk" x="311.5 231.0" y="46 189">..</text>
+<text class="soft" x="287.0" y="90">~</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="milk" x="318.5 238.0" y="46 189">_.</text>
+<text class="soft" x="304.5 294.0" y="68 90">~-</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="milk" x="325.5 245.0 245.0" y="46 189 200">__~</text>
+<text class="soft" x="311.5 301.0" y="68 90">-.</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="milk" x="329.0 252.0 252.0" y="57 189 200">~_~</text>
+<text class="soft" x="318.5" y="68">.</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="milk" x="336.0 196.0 259.0" y="57 79 200">-.-</text>
+<text class="soft" x="322.0" y="79">~</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="milk" x="217.0 343.0 206.5 203.0 196.0 192.5 266.0" y="57 57 68 79 90 101 200">...+(.-</text>
+<text class="soft" x="329.0" y="79">.</text>
+</g>
+<g id="face">
+<g class="r" style="animation-delay:-0.8s">
+<text class="milk" x="252.0" y="101">.</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="milk" x="308.0" y="101">.</text>
+</g>
+<g class="happy">
+<g class="r" style="animation-delay:-0.0s">
+<text class="ink" x="311.5" y="123">/</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="ink" x="318.5" y="123">\</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="ink" x="241.5" y="123">/</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="ink" x="248.5" y="123">\</text>
+</g>
+</g>
+<g class="peek">
+<g class="r" style="animation-delay:-0.0s">
+<text class="ink" x="315.0" y="123">@</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="ink" x="245.0" y="123">@</text>
+</g>
+</g>
+<g class="r" style="animation-delay:-0.0s">
+<text class="ink" x="287.0" y="167">&#x27;</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="ink" x="308.0" y="145">-</text>
+</g>
+<g class="r" style="animation-delay:-0.2s">
+<text class="pink" x="322.0" y="134">/</text>
+<text class="ink" x="315.0 308.0" y="145 156">-&#x27;</text>
+</g>
+<g class="r" style="animation-delay:-0.3s">
+<text class="pink" x="329.0" y="134">/</text>
+<text class="ink" x="322.0 315.0" y="145 156">--</text>
+</g>
+<g class="r" style="animation-delay:-0.4s">
+<text class="pink" x="336.0" y="134">/</text>
+<text class="ink" x="329.0 322.0" y="145 156">-.</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="pink" x="224.0" y="134">/</text>
+</g>
+<g class="r" style="animation-delay:-0.7s">
+<text class="pink" x="231.0" y="134">/</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="pink" x="238.0" y="134">/</text>
+<text class="ink" x="231.0" y="145">-</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="ink" x="238.0" y="145">-</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="ink" x="245.0 238.0" y="145 156">-.</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="ink" x="252.0 245.0" y="145 156">--</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="ink" x="252.0" y="156">&#x27;</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="ink" x="266.0" y="145">\</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="ink" x="280.0 273.0" y="134 145">#_</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="ink" x="280.0 273.0" y="145 156">_\</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="ink" x="287.0 273.0" y="145 167">_&#x27;</text>
+<text class="red" x="280.0" y="156">U</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="ink" x="294.0 287.0 280.0" y="145 156 167">//-</text>
+</g>
+</g>
+</g>
+<g class="heart">
+<g class="r" style="animation-delay:-0.0s">
+<text class="red" x="469.0 462.0 455.0 448.0 441.0 441.0 434.0" y="68 79 90 101 112 123 134">#######</text>
+</g>
+<g class="r" style="animation-delay:-0.1s">
+<text class="red" x="469.0 462.0 455.0 448.0" y="79 90 101 112">####</text>
+</g>
+<g class="r" style="animation-delay:-0.8s">
+<text class="red" x="406.0 399.0" y="57 68">##</text>
+</g>
+<g class="r" style="animation-delay:-0.9s">
+<text class="red" x="413.0 406.0 399.0" y="57 68 79">###</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="red" x="420.0 413.0 406.0" y="57 68 79">###</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="red" x="420.0 413.0 406.0" y="68 79 90">###</text>
+</g>
+<g class="r" style="animation-delay:-1.2s">
+<text class="red" x="427.0 420.0 413.0" y="68 79 90">###</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="red" x="427.0 420.0 413.0" y="79 90 101">###</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="red" x="448.0 441.0 434.0 427.0 420.0" y="57 68 79 90 101">#####</text>
+</g>
+<g class="r" style="animation-delay:-1.5s">
+<text class="red" x="455.0 448.0 441.0 434.0 427.0 420.0" y="57 68 79 90 101 112">######</text>
+</g>
+<g class="r" style="animation-delay:-1.6s">
+<text class="red" x="462.0 455.0 448.0 441.0 434.0 427.0 427.0" y="57 68 79 90 101 112 123">#######</text>
+</g>
+<g class="r" style="animation-delay:-1.7s">
+<text class="red" x="462.0 455.0 448.0 441.0 434.0 434.0" y="68 79 90 101 112 123">######</text>
+</g>
+</g>
+<g class="star">
+<g class="r" style="animation-delay:-0.4s">
+<text class="gold" x="490.0 497.0" y="79 68">-|</text>
+</g>
+<g class="r" style="animation-delay:-0.5s">
+<text class="gold" x="497.0" y="79">+</text>
+</g>
+<g class="r" style="animation-delay:-0.6s">
+<text class="gold" x="504.0 497.0" y="79 90">-|</text>
+</g>
+</g>
+<g class="star2">
+<g class="r" style="animation-delay:-1.2s">
+<text class="gold" x="56.0" y="57">-</text>
+</g>
+<g class="r" style="animation-delay:-1.3s">
+<text class="gold" x="63.0 63.0" y="57 46">+|</text>
+</g>
+<g class="r" style="animation-delay:-1.4s">
+<text class="gold" x="70.0 63.0" y="57 68">-|</text>
+</g>
+</g>
+<g class="star2">
+<g class="r" style="animation-delay:-0.9s">
+<text class="gold" x="476.0 483.0" y="167 156">-|</text>
+</g>
+<g class="r" style="animation-delay:-1.0s">
+<text class="gold" x="483.0" y="167">+</text>
+</g>
+<g class="r" style="animation-delay:-1.1s">
+<text class="gold" x="490.0 483.0" y="167 178">-|</text>
+</g>
+</g>
+</svg>
