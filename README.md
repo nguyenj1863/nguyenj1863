@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/seal.svg" width="340" alt="A smiling whipped cream seal waving next to a strawberry on crème brûlée.">
+  <img src="./assets/seal.svg" width="340" alt="A whipped cream seal in round glasses debugging a strawberry computer on crème brûlée.">
 </p>
 
 <h2 align="center">Hey, I'm John Nguyen :)</h2>
