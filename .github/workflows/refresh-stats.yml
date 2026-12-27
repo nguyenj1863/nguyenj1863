@@ -2,13 +2,6 @@ name: Refresh GitHub profile charts
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '19 7 * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/generate_stats.py'
-      - '.github/workflows/refresh-stats.yml'
 
 permissions:
   contents: write

@@ -1,0 +1,53 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 176" width="256" height="176">
+  <title>ASCII butterfly</title>
+  <style>
+    text { font: bold 15px "DejaVu Sans Mono", "Courier New", monospace; white-space: pre; fill: #c45013 }
+    .tip { fill: #e67b24 }
+    .body { fill: #79503d }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #ff9850 }
+      .tip { fill: #ffca80 }
+      .body { fill: #ffdab8 }
+    }
+    @keyframes flutter {
+      0%, 42%, 75%, 100% { transform: scaleX(1) }
+      19% { transform: scaleX(.42) }
+      58% { transform: scaleX(.64) }
+    }
+    @keyframes hover {
+      0%, 100% { transform: translateY(3px) }
+      48% { transform: translateY(-4px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #wings { animation: flutter 3.6s ease-in-out infinite }
+      #flight { animation: hover 3.6s ease-in-out infinite }
+    }
+  </style>
+  <g transform="translate(128 0)" text-anchor="middle">
+    <g id="flight" xml:space="preserve">
+      <g id="wings">
+        <g id="left" xml:space="preserve" text-anchor="start">
+          <text x="-132" y="23">  .--.</text>
+          <text x="-132" y="36"> /#<tspan class="tip">*</tspan>::'-.</text>
+          <text x="-132" y="49"> |:<tspan class="tip">@</tspan>#<tspan class="tip">*</tspan>:. '-.</text>
+          <text x="-132" y="62">  \<tspan class="tip">*</tspan>:::<tspan class="tip">+</tspan><tspan class="tip">*</tspan>:. \</text>
+          <text x="-132" y="75">   '#<tspan class="tip">*</tspan>..:<tspan class="tip">+</tspan><tspan class="tip">+</tspan>:.\</text>
+          <text x="-132" y="88">     '-=<tspan class="tip">+</tspan><tspan class="tip">*</tspan><tspan class="tip">*</tspan>##></text>
+          <text x="-132" y="101">     .-:<tspan class="tip">*</tspan>##<tspan class="tip">*</tspan>'/</text>
+          <text x="-132" y="114">      /#<tspan class="tip">*</tspan><tspan class="tip">+</tspan>:.:<tspan class="tip">*</tspan>/</text>
+          <text x="-132" y="127">      |:<tspan class="tip">O</tspan>#<tspan class="tip">*</tspan>::/</text>
+          <text x="-132" y="140">       \<tspan class="tip">*</tspan>::.'/</text>
+          <text x="-132" y="153">        '--'</text>
+        </g>
+        <use xlink:href="#left" transform="scale(-1 1)"/>
+      </g>
+      <text class="body" y="45">.   .</text>
+      <text class="body" y="58">\ /</text>
+      <text class="body" y="71">o</text>
+      <text class="body" y="84">#</text>
+      <text class="body" y="97">#</text>
+      <text class="body" y="110">:</text>
+      <text class="body" y="123">'</text>
+    </g>
+  </g>
+</svg>
