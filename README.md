@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://nguyenj1863s-projects.vercel.app/"><img src="./assets/seal.svg" width="340" alt="A whipped cream seal blinking next to a strawberry on crème brûlée. Visit John's portfolio."></a>
+  <a href="https://nguyenj1863s-projects.vercel.app/"><img src="./assets/seal.svg" width="340" alt="A smiling whipped cream seal waving next to a strawberry on crème brûlée. Visit John's portfolio."></a>
 </p>
 
 <h2 align="center">Hey, I'm John Nguyen :)</h2>
