@@ -11,7 +11,7 @@
 
 I'm currently building a **study pet**.
 
-At **Karbon Digital**, I built multilingual RAG pipelines that used OCR to extract text from scanned documents, retrieved relevant passages, and generated summaries. At **Kal-Polymers**, I built dashboards that helped factory teams compare downtime across nine production lines.
+At **Karbon Digital**, I built multilingual RAG pipelines that used OCR to extract text from scanned documents, retrieved relevant passages, and generated summaries. At **Kal-Polymers**, I built dashboards that helped the finance team track market prices and production teams compare downtime across nine lines.
 
 ### Hackathon projects
 
